@@ -1394,14 +1394,54 @@
       "sl_mult": 1.0,
       "entry_hour": 9,
       "entry_min": 45,
-      "cash": 40000.0,
+      "cash": 40485.6,
       "peak_equity": 40000.0,
       "max_dd": 0.0,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261211P00698000",
+            "right": "P",
+            "strike": 698.0,
+            "expiry": "2026-12-11",
+            "qty": -1,
+            "entry_price": 0.9
+          },
+          {
+            "symbol": "SPY261211P00695000",
+            "right": "P",
+            "strike": 695.0,
+            "expiry": "2026-12-11",
+            "qty": 1,
+            "entry_price": 0.56
+          },
+          {
+            "symbol": "SPY261211C00709000",
+            "right": "C",
+            "strike": 709.0,
+            "expiry": "2026-12-11",
+            "qty": -1,
+            "entry_price": 1.81
+          },
+          {
+            "symbol": "SPY261211C00712000",
+            "right": "C",
+            "strike": 712.0,
+            "expiry": "2026-12-11",
+            "qty": 1,
+            "entry_price": 0.91
+          }
+        ],
+        "contracts": 4,
+        "entry_cost": -496.0,
+        "max_risk": 704.0,
+        "expiry": "2026-12-11",
+        "open_date": "2026-12-11"
+      },
       "trade_pnls": [],
       "daily_equity": [],
-      "last_trade_date": null,
+      "last_trade_date": "2026-12-11",
       "last_eod_date": null
     },
     {
@@ -1624,14 +1664,38 @@
       "sl_mult": 1.0,
       "entry_hour": 9,
       "entry_min": 45,
-      "cash": 40000.0,
+      "cash": 40122.1,
       "peak_equity": 40000.0,
       "max_dd": 0.0,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261211P00699000",
+            "right": "P",
+            "strike": 699.0,
+            "expiry": "2026-12-11",
+            "qty": -1,
+            "entry_price": 1.09
+          },
+          {
+            "symbol": "SPY261211P00696000",
+            "right": "P",
+            "strike": 696.0,
+            "expiry": "2026-12-11",
+            "qty": 1,
+            "entry_price": 0.67
+          }
+        ],
+        "contracts": 3,
+        "entry_cost": -126.0,
+        "max_risk": 774.0,
+        "expiry": "2026-12-11",
+        "open_date": "2026-12-11"
+      },
       "trade_pnls": [],
       "daily_equity": [],
-      "last_trade_date": null,
+      "last_trade_date": "2026-12-11",
       "last_eod_date": null
     },
     {
@@ -2084,14 +2148,54 @@
       "sl_mult": 1.5,
       "entry_hour": 9,
       "entry_min": 45,
-      "cash": 40000.0,
+      "cash": 42844.0,
       "peak_equity": 40000.0,
       "max_dd": 0.0,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261211P00701000",
+            "right": "P",
+            "strike": 701.0,
+            "expiry": "2026-12-11",
+            "qty": -1,
+            "entry_price": 1.48
+          },
+          {
+            "symbol": "SPY261211P00696000",
+            "right": "P",
+            "strike": 696.0,
+            "expiry": "2026-12-11",
+            "qty": 1,
+            "entry_price": 0.67
+          },
+          {
+            "symbol": "SPY261211C00706000",
+            "right": "C",
+            "strike": 706.0,
+            "expiry": "2026-12-11",
+            "qty": -1,
+            "entry_price": 3.22
+          },
+          {
+            "symbol": "SPY261211C00711000",
+            "right": "C",
+            "strike": 711.0,
+            "expiry": "2026-12-11",
+            "qty": 1,
+            "entry_price": 1.16
+          }
+        ],
+        "contracts": 10,
+        "entry_cost": -2870.0,
+        "max_risk": 2130.0,
+        "expiry": "2026-12-11",
+        "open_date": "2026-12-11"
+      },
       "trade_pnls": [],
       "daily_equity": [],
-      "last_trade_date": null,
+      "last_trade_date": "2026-12-11",
       "last_eod_date": null
     },
     {
