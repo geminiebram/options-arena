@@ -1,0 +1,30 @@
+name: Run 100-Trader Arena
+
+on:
+  schedule:
+    # Runs every 15 minutes, Mon-Fri, 9:30 AM - 4:15 PM ET
+    - cron: '*/15 13-21 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python forward_arena.py
+      - name: Save state & update leaderboard
+        run: |
+          git config user.name "Arena Bot"
+          git config user.email "bot@users.noreply.github.com"
+          for f in arena_state.json leaderboard.md leaderboard.csv; do
+            [ -f "$f" ] && git add "$f"
+          done
+          git diff --staged --quiet || git commit -m "Update live arena $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
