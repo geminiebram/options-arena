@@ -474,41 +474,43 @@
       "sl_mult": 1.5,
       "entry_hour": 10,
       "entry_min": 15,
-      "cash": 40079.7,
+      "cash": 40252.799999999996,
       "peak_equity": 40034.7,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
         "legs": [
           {
-            "symbol": "SPY270115C00745000",
+            "symbol": "SPY270122C00730000",
             "right": "C",
-            "strike": 745.0,
-            "expiry": "2027-01-15",
+            "strike": 730.0,
+            "expiry": "2027-01-22",
             "qty": -1,
-            "entry_price": 2.85
+            "entry_price": 3.94
           },
           {
-            "symbol": "SPY270115C00750000",
+            "symbol": "SPY270122C00735000",
             "right": "C",
-            "strike": 750.0,
-            "expiry": "2027-01-15",
+            "strike": 735.0,
+            "expiry": "2027-01-22",
             "qty": 1,
-            "entry_price": 2.04
+            "entry_price": 2.88
           }
         ],
-        "contracts": 1,
-        "entry_cost": -81.0,
-        "max_risk": 419.0,
-        "expiry": "2027-01-15",
-        "open_date": "2026-12-11"
+        "contracts": 2,
+        "entry_cost": -212.0,
+        "max_risk": 788.0,
+        "expiry": "2027-01-22",
+        "open_date": "2026-12-15"
       },
-      "trade_pnls": [],
+      "trade_pnls": [
+        44.7
+      ],
       "daily_equity": [
         40002.7,
         40034.7
       ],
-      "last_trade_date": "2026-12-11",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -524,41 +526,43 @@
       "sl_mult": 2.0,
       "entry_hour": 10,
       "entry_min": 15,
-      "cash": 40211.4,
+      "cash": 40382.200000000004,
       "peak_equity": 40085.4,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
         "legs": [
           {
-            "symbol": "SPY270115C00740000",
+            "symbol": "SPY270122C00723000",
             "right": "C",
-            "strike": 740.0,
-            "expiry": "2027-01-15",
+            "strike": 723.0,
+            "expiry": "2027-01-22",
             "qty": -1,
-            "entry_price": 3.97
+            "entry_price": 5.84
           },
           {
-            "symbol": "SPY270115C00745000",
+            "symbol": "SPY270122C00728000",
             "right": "C",
-            "strike": 745.0,
-            "expiry": "2027-01-15",
+            "strike": 728.0,
+            "expiry": "2027-01-22",
             "qty": 1,
-            "entry_price": 2.9
+            "entry_price": 4.47
           }
         ],
         "contracts": 2,
-        "entry_cost": -214.0,
-        "max_risk": 786.0,
-        "expiry": "2027-01-15",
-        "open_date": "2026-12-11"
+        "entry_cost": -274.0,
+        "max_risk": 726.0,
+        "expiry": "2027-01-22",
+        "open_date": "2026-12-15"
       },
-      "trade_pnls": [],
+      "trade_pnls": [
+        113.4
+      ],
       "daily_equity": [
         40005.4,
         40085.4
       ],
-      "last_trade_date": "2026-12-11",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -1384,41 +1388,43 @@
       "sl_mult": 1.5,
       "entry_hour": 10,
       "entry_min": 30,
-      "cash": 40386.1,
+      "cash": 40627.299999999996,
       "peak_equity": 40150.6,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
         "legs": [
           {
-            "symbol": "SPY270108C00732000",
+            "symbol": "SPY270108C00716000",
             "right": "C",
-            "strike": 732.0,
+            "strike": 716.0,
             "expiry": "2027-01-08",
             "qty": -1,
-            "entry_price": 4.75
+            "entry_price": 5.22
           },
           {
-            "symbol": "SPY270108C00737000",
+            "symbol": "SPY270108C00721000",
             "right": "C",
-            "strike": 737.0,
+            "strike": 721.0,
             "expiry": "2027-01-08",
             "qty": 1,
-            "entry_price": 3.45
+            "entry_price": 3.8
           }
         ],
         "contracts": 3,
-        "entry_cost": -390.0,
-        "max_risk": 1110.0,
+        "entry_cost": -426.0,
+        "max_risk": 1074.0,
         "expiry": "2027-01-08",
-        "open_date": "2026-12-11"
+        "open_date": "2026-12-15"
       },
-      "trade_pnls": [],
+      "trade_pnls": [
+        209.1
+      ],
       "daily_equity": [
         40003.6,
         40150.6
       ],
-      "last_trade_date": "2026-12-11",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -2294,11 +2300,35 @@
       "sl_mult": 0.4,
       "entry_hour": 10,
       "entry_min": 0,
-      "cash": 38617.600000000006,
+      "cash": 37591.100000000006,
       "peak_equity": 40024.8,
       "max_dd": 0.0032299999999999274,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY270115P00695000",
+            "right": "P",
+            "strike": 695.0,
+            "expiry": "2027-01-15",
+            "qty": 1,
+            "entry_price": 16.44
+          },
+          {
+            "symbol": "SPY270115P00690000",
+            "right": "P",
+            "strike": 690.0,
+            "expiry": "2027-01-15",
+            "qty": -1,
+            "entry_price": 14.4
+          }
+        ],
+        "contracts": 5,
+        "entry_cost": 1020.0,
+        "max_risk": 1020.0,
+        "expiry": "2027-01-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         -1377.2
       ],
@@ -2306,7 +2336,7 @@
         39870.8,
         40024.8
       ],
-      "last_trade_date": "2026-12-11",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -3301,11 +3331,51 @@
       "sl_mult": 1.5,
       "entry_hour": 10,
       "entry_min": 0,
-      "cash": 39929.79999999999,
+      "cash": 40032.999999999985,
       "peak_equity": 40056.399999999994,
       "max_dd": 0.0031605436334769437,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00690000",
+            "right": "P",
+            "strike": 690.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.36
+          },
+          {
+            "symbol": "SPY261215P00685000",
+            "right": "P",
+            "strike": 685.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.11
+          },
+          {
+            "symbol": "SPY261215C00702000",
+            "right": "C",
+            "strike": 702.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.18
+          },
+          {
+            "symbol": "SPY261215C00705000",
+            "right": "C",
+            "strike": 705.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.06
+          }
+        ],
+        "contracts": 3,
+        "entry_cost": -111.0,
+        "max_risk": 789.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         64.2,
         -118.8
@@ -3314,7 +3384,7 @@
         40056.4,
         39929.8
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -3359,11 +3429,51 @@
       "sl_mult": 1.0,
       "entry_hour": 10,
       "entry_min": 30,
-      "cash": 39959.79999999999,
+      "cash": 40119.999999999985,
       "peak_equity": 40104.399999999994,
       "max_dd": 0.003605589411635777,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00690000",
+            "right": "P",
+            "strike": 690.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.36
+          },
+          {
+            "symbol": "SPY261215P00685000",
+            "right": "P",
+            "strike": 685.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.11
+          },
+          {
+            "symbol": "SPY261215C00700000",
+            "right": "C",
+            "strike": 700.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.43
+          },
+          {
+            "symbol": "SPY261215C00703000",
+            "right": "C",
+            "strike": 703.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.12
+          }
+        ],
+        "contracts": 3,
+        "entry_cost": -168.0,
+        "max_risk": 732.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         112.2,
         -136.8
@@ -3372,7 +3482,7 @@
         40104.4,
         39959.8
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -3388,11 +3498,51 @@
       "sl_mult": 1.5,
       "entry_hour": 11,
       "entry_min": 0,
-      "cash": 39947.20000000001,
+      "cash": 40038.000000000015,
       "peak_equity": 40089.600000000006,
       "max_dd": 0.0035520434227329324,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00690000",
+            "right": "P",
+            "strike": 690.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.36
+          },
+          {
+            "symbol": "SPY261215P00685000",
+            "right": "P",
+            "strike": 685.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.11
+          },
+          {
+            "symbol": "SPY261215C00701000",
+            "right": "C",
+            "strike": 701.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.28
+          },
+          {
+            "symbol": "SPY261215C00706000",
+            "right": "C",
+            "strike": 706.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.05
+          }
+        ],
+        "contracts": 2,
+        "entry_cost": -96.0,
+        "max_risk": 904.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         94.8,
         -137.2
@@ -3401,7 +3551,7 @@
         40089.6,
         39947.2
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -3417,11 +3567,35 @@
       "sl_mult": 0.4,
       "entry_hour": 10,
       "entry_min": 0,
-      "cash": 41078.0,
+      "cash": 40455.0,
       "peak_equity": 41078.0,
       "max_dd": 0.0119,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00695000",
+            "right": "P",
+            "strike": 695.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 1.46
+          },
+          {
+            "symbol": "SPY261215P00693000",
+            "right": "P",
+            "strike": 693.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.85
+          }
+        ],
+        "contracts": 10,
+        "entry_cost": 610.0,
+        "max_risk": 610.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         -463.0,
         1567.0
@@ -3430,7 +3604,7 @@
         39524.0,
         41078.0
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -3446,11 +3620,35 @@
       "sl_mult": 0.5,
       "entry_hour": 10,
       "entry_min": 0,
-      "cash": 41388.0,
+      "cash": 40745.0,
       "peak_equity": 41388.0,
       "max_dd": 0.00965,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00694000",
+            "right": "P",
+            "strike": 694.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 1.11
+          },
+          {
+            "symbol": "SPY261215P00691000",
+            "right": "P",
+            "strike": 691.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.48
+          }
+        ],
+        "contracts": 10,
+        "entry_cost": 630.0,
+        "max_risk": 630.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         -373.0,
         1787.0
@@ -3459,7 +3657,7 @@
         39614.0,
         41388.0
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -3475,11 +3673,35 @@
       "sl_mult": 0.5,
       "entry_hour": 10,
       "entry_min": 15,
-      "cash": 41118.0,
+      "cash": 40605.0,
       "peak_equity": 41118.0,
       "max_dd": 0.00965,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00693000",
+            "right": "P",
+            "strike": 693.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.86
+          },
+          {
+            "symbol": "SPY261215P00690000",
+            "right": "P",
+            "strike": 690.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.36
+          }
+        ],
+        "contracts": 10,
+        "entry_cost": 500.0,
+        "max_risk": 500.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         -373.0,
         1517.0
@@ -3488,7 +3710,7 @@
         39614.0,
         41118.0
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -3504,11 +3726,35 @@
       "sl_mult": 0.35,
       "entry_hour": 10,
       "entry_min": 15,
-      "cash": 42061.600000000006,
+      "cash": 41267.200000000004,
       "peak_equity": 42061.600000000006,
       "max_dd": 0.016559999999999856,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00695000",
+            "right": "P",
+            "strike": 695.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 1.46
+          },
+          {
+            "symbol": "SPY261215P00691000",
+            "right": "P",
+            "strike": 691.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.48
+          }
+        ],
+        "contracts": 8,
+        "entry_cost": 784.0,
+        "max_risk": 784.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         -650.7,
         2737.0
@@ -3517,7 +3763,7 @@
         39337.6,
         42061.6
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -3533,11 +3779,35 @@
       "sl_mult": 0.5,
       "entry_hour": 10,
       "entry_min": 30,
-      "cash": 42008.0,
+      "cash": 41245.0,
       "peak_equity": 42008.0,
       "max_dd": 0.01215,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00694000",
+            "right": "P",
+            "strike": 694.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 1.11
+          },
+          {
+            "symbol": "SPY261215P00690000",
+            "right": "P",
+            "strike": 690.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.36
+          }
+        ],
+        "contracts": 10,
+        "entry_cost": 750.0,
+        "max_risk": 750.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         -473.0,
         2507.0
@@ -3546,7 +3816,7 @@
         39514.0,
         42008.0
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -3562,38 +3832,15 @@
       "sl_mult": 1.0,
       "entry_hour": 9,
       "entry_min": 45,
-      "cash": 39557.49999999999,
+      "cash": 39235.59999999999,
       "peak_equity": 40088.2,
       "max_dd": 0.016433763551369305,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261215P00696000",
-            "right": "P",
-            "strike": 696.0,
-            "expiry": "2026-12-15",
-            "qty": -1,
-            "entry_price": 0.98
-          },
-          {
-            "symbol": "SPY261215P00693000",
-            "right": "P",
-            "strike": 693.0,
-            "expiry": "2026-12-15",
-            "qty": 1,
-            "entry_price": 0.54
-          }
-        ],
-        "contracts": 3,
-        "entry_cost": -132.0,
-        "max_risk": 768.0,
-        "expiry": "2026-12-15",
-        "open_date": "2026-12-15"
-      },
+      "position": null,
       "trade_pnls": [
         92.1,
-        -654.9
+        -654.9,
+        -189.9
       ],
       "daily_equity": [
         40088.2,
@@ -3615,11 +3862,35 @@
       "sl_mult": 1.5,
       "entry_hour": 10,
       "entry_min": 0,
-      "cash": 39762.399999999994,
+      "cash": 39833.49999999999,
       "peak_equity": 40073.2,
       "max_dd": 0.007755806873421711,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00690000",
+            "right": "P",
+            "strike": 690.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.36
+          },
+          {
+            "symbol": "SPY261215P00685000",
+            "right": "P",
+            "strike": 685.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.11
+          }
+        ],
+        "contracts": 3,
+        "entry_cost": -75.0,
+        "max_risk": 825.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         77.1,
         -306.9
@@ -3628,7 +3899,7 @@
         40073.2,
         39762.4
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -3644,11 +3915,35 @@
       "sl_mult": 2.0,
       "entry_hour": 10,
       "entry_min": 15,
-      "cash": 40007.600000000006,
+      "cash": 40055.00000000001,
       "peak_equity": 40062.8,
       "max_dd": 0.0013778367962298463,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00690000",
+            "right": "P",
+            "strike": 690.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.36
+          },
+          {
+            "symbol": "SPY261215P00685000",
+            "right": "P",
+            "strike": 685.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.11
+          }
+        ],
+        "contracts": 2,
+        "entry_cost": -50.0,
+        "max_risk": 950.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         65.4,
         -52.6
@@ -3657,7 +3952,7 @@
         40062.8,
         40007.6
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -3673,11 +3968,35 @@
       "sl_mult": 1.0,
       "entry_hour": 10,
       "entry_min": 30,
-      "cash": 39554.0,
+      "cash": 39607.4,
       "peak_equity": 40000.0,
       "max_dd": 0.01115,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00692000",
+            "right": "P",
+            "strike": 692.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.65
+          },
+          {
+            "symbol": "SPY261215P00690000",
+            "right": "P",
+            "strike": 690.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.37
+          }
+        ],
+        "contracts": 2,
+        "entry_cost": -56.0,
+        "max_risk": 544.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         -192.9,
         -246.6
@@ -3686,7 +4005,7 @@
         39803.2,
         39554.0
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -3702,11 +4021,35 @@
       "sl_mult": 1.5,
       "entry_hour": 11,
       "entry_min": 0,
-      "cash": 39877.600000000006,
+      "cash": 39925.00000000001,
       "peak_equity": 40100.8,
       "max_dd": 0.005565973746159605,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00690000",
+            "right": "P",
+            "strike": 690.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.36
+          },
+          {
+            "symbol": "SPY261215P00685000",
+            "right": "P",
+            "strike": 685.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.11
+          }
+        ],
+        "contracts": 2,
+        "entry_cost": -50.0,
+        "max_risk": 950.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         103.4,
         -220.6
@@ -3715,7 +4058,7 @@
         40100.8,
         39877.6
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -4126,11 +4469,27 @@
       "sl_mult": 0.5,
       "entry_hour": 10,
       "entry_min": 0,
-      "cash": 41197.3,
+      "cash": 40530.8,
       "peak_equity": 41197.3,
       "max_dd": 0.023242499999999926,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00692000",
+            "right": "P",
+            "strike": 692.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.66
+          }
+        ],
+        "contracts": 10,
+        "entry_cost": 660.0,
+        "max_risk": 660.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         -923.85,
         2133.5
@@ -4139,7 +4498,7 @@
         39070.3,
         41197.3
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -4155,11 +4514,27 @@
       "sl_mult": 0.5,
       "entry_hour": 10,
       "entry_min": 15,
-      "cash": 40684.0,
+      "cash": 40307.5,
       "peak_equity": 40684.0,
       "max_dd": 0.014825,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00690000",
+            "right": "P",
+            "strike": 690.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.37
+          }
+        ],
+        "contracts": 10,
+        "entry_cost": 370.0,
+        "max_risk": 370.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         -586.5,
         1283.5
@@ -4168,7 +4543,7 @@
         39407.0,
         40684.0
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -4184,11 +4559,27 @@
       "sl_mult": 0.6,
       "entry_hour": 10,
       "entry_min": 30,
-      "cash": 40254.0,
+      "cash": 39877.5,
       "peak_equity": 40254.0,
       "max_dd": 0.011825,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00690000",
+            "right": "P",
+            "strike": 690.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.37
+          }
+        ],
+        "contracts": 10,
+        "entry_cost": 370.0,
+        "max_risk": 370.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         -466.5,
         733.5
@@ -4197,7 +4588,7 @@
         39527.0,
         40254.0
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -4213,11 +4604,27 @@
       "sl_mult": 0.45,
       "entry_hour": 11,
       "entry_min": 0,
-      "cash": 41094.0,
+      "cash": 40427.5,
       "peak_equity": 41094.0,
       "max_dd": 0.025825,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00692000",
+            "right": "P",
+            "strike": 692.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.66
+          }
+        ],
+        "contracts": 10,
+        "entry_cost": 660.0,
+        "max_risk": 660.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         -1026.5,
         2133.5
@@ -4226,7 +4633,7 @@
         38967.0,
         41094.0
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -4340,11 +4747,51 @@
       "sl_mult": 2.0,
       "entry_hour": 10,
       "entry_min": 0,
-      "cash": 38327.8,
+      "cash": 39072.600000000006,
       "peak_equity": 40000.0,
       "max_dd": 0.041804999999999926,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00692000",
+            "right": "P",
+            "strike": 692.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.65
+          },
+          {
+            "symbol": "SPY261215P00685000",
+            "right": "P",
+            "strike": 685.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.11
+          },
+          {
+            "symbol": "SPY261215C00699000",
+            "right": "C",
+            "strike": 699.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.63
+          },
+          {
+            "symbol": "SPY261215C00704000",
+            "right": "C",
+            "strike": 704.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.08
+          }
+        ],
+        "contracts": 7,
+        "entry_cost": -763.0,
+        "max_risk": 2737.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         -212.4,
         -1418.2
@@ -4353,7 +4800,7 @@
         39764.2,
         38327.8
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -4369,11 +4816,51 @@
       "sl_mult": 2.5,
       "entry_hour": 10,
       "entry_min": 15,
-      "cash": 39072.399999999994,
+      "cash": 39876.99999999999,
       "peak_equity": 40258.0,
       "max_dd": 0.029450047195588597,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00691000",
+            "right": "P",
+            "strike": 691.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.48
+          },
+          {
+            "symbol": "SPY261215P00685000",
+            "right": "P",
+            "strike": 685.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.11
+          },
+          {
+            "symbol": "SPY261215C00699000",
+            "right": "C",
+            "strike": 699.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.63
+          },
+          {
+            "symbol": "SPY261215C00704000",
+            "right": "C",
+            "strike": 704.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.08
+          }
+        ],
+        "contracts": 9,
+        "entry_cost": -828.0,
+        "max_risk": 3672.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         284.0,
         -1164.8
@@ -4382,7 +4869,7 @@
         40258.0,
         39072.4
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -4398,11 +4885,51 @@
       "sl_mult": 2.0,
       "entry_hour": 10,
       "entry_min": 30,
-      "cash": 37889.2,
+      "cash": 39164.399999999994,
       "peak_equity": 40000.0,
       "max_dd": 0.052770000000000074,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00693000",
+            "right": "P",
+            "strike": 693.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.85
+          },
+          {
+            "symbol": "SPY261215P00690000",
+            "right": "P",
+            "strike": 690.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.37
+          },
+          {
+            "symbol": "SPY261215C00697000",
+            "right": "C",
+            "strike": 697.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 1.33
+          },
+          {
+            "symbol": "SPY261215C00702000",
+            "right": "C",
+            "strike": 702.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.19
+          }
+        ],
+        "contracts": 8,
+        "entry_cost": -1296.0,
+        "max_risk": 2704.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         -346.0,
         -1715.4
@@ -4411,7 +4938,7 @@
         39628.0,
         37889.2
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
@@ -4427,11 +4954,51 @@
       "sl_mult": 3.0,
       "entry_hour": 11,
       "entry_min": 0,
-      "cash": 37686.0,
+      "cash": 38750.0,
       "peak_equity": 40000.0,
       "max_dd": 0.05785,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY261215P00692000",
+            "right": "P",
+            "strike": 692.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.65
+          },
+          {
+            "symbol": "SPY261215P00685000",
+            "right": "P",
+            "strike": 685.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.11
+          },
+          {
+            "symbol": "SPY261215C00699000",
+            "right": "C",
+            "strike": 699.0,
+            "expiry": "2026-12-15",
+            "qty": -1,
+            "entry_price": 0.63
+          },
+          {
+            "symbol": "SPY261215C00704000",
+            "right": "C",
+            "strike": 704.0,
+            "expiry": "2026-12-15",
+            "qty": 1,
+            "entry_price": 0.08
+          }
+        ],
+        "contracts": 10,
+        "entry_cost": -1090.0,
+        "max_risk": 3910.0,
+        "expiry": "2026-12-15",
+        "open_date": "2026-12-15"
+      },
       "trade_pnls": [
         -236.0,
         -2026.0
@@ -4440,7 +5007,7 @@
         39738.0,
         37686.0
       ],
-      "last_trade_date": "2026-12-14",
+      "last_trade_date": "2026-12-15",
       "last_eod_date": "2026-12-14"
     },
     {
