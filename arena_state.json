@@ -3651,39 +3651,16 @@
       "sl_mult": 0.5,
       "entry_hour": 10,
       "entry_min": 15,
-      "cash": 42449.009765625,
+      "cash": 42866.009765625,
       "peak_equity": 41118.0,
       "max_dd": 0.00965,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261216P00690000",
-            "right": "P",
-            "strike": 690.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 1.3
-          },
-          {
-            "symbol": "SPY261216P00685000",
-            "right": "P",
-            "strike": 685.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 0.41
-          }
-        ],
-        "contracts": 10,
-        "entry_cost": 890.0,
-        "max_risk": 890.0,
-        "expiry": "2026-12-16",
-        "open_date": "2026-12-16"
-      },
+      "position": null,
       "trade_pnls": [
         -373.0,
         1517.0,
-        2247.01
+        2247.01,
+        -473.0
       ],
       "daily_equity": [
         39614.0,
@@ -3798,39 +3775,16 @@
       "sl_mult": 1.5,
       "entry_hour": 10,
       "entry_min": 0,
-      "cash": 39900.69999999999,
+      "cash": 39869.79999999999,
       "peak_equity": 40073.2,
       "max_dd": 0.007755806873421711,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261216P00685000",
-            "right": "P",
-            "strike": 685.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 0.41
-          },
-          {
-            "symbol": "SPY261216P00680000",
-            "right": "P",
-            "strike": 680.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.16
-          }
-        ],
-        "contracts": 3,
-        "entry_cost": -75.0,
-        "max_risk": 825.0,
-        "expiry": "2026-12-16",
-        "open_date": "2026-12-16"
-      },
+      "position": null,
       "trade_pnls": [
         77.1,
         -306.9,
-        71.1
+        71.1,
+        44.1
       ],
       "daily_equity": [
         40073.2,
@@ -3937,39 +3891,16 @@
       "sl_mult": 1.5,
       "entry_hour": 11,
       "entry_min": 0,
-      "cash": 40015.80000000001,
+      "cash": 39995.20000000001,
       "peak_equity": 40100.8,
       "max_dd": 0.005565973746159605,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261216P00685000",
-            "right": "P",
-            "strike": 685.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 0.67
-          },
-          {
-            "symbol": "SPY261216P00680000",
-            "right": "P",
-            "strike": 680.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.19
-          }
-        ],
-        "contracts": 2,
-        "entry_cost": -96.0,
-        "max_risk": 904.0,
-        "expiry": "2026-12-16",
-        "open_date": "2026-12-16"
-      },
+      "position": null,
       "trade_pnls": [
         103.4,
         -220.6,
-        47.4
+        47.4,
+        75.4
       ],
       "daily_equity": [
         40100.8,
@@ -4453,31 +4384,16 @@
       "sl_mult": 0.6,
       "entry_hour": 10,
       "entry_min": 30,
-      "cash": 39444.5,
+      "cash": 39568.0,
       "peak_equity": 40254.0,
       "max_dd": 0.011825,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261216P00685000",
-            "right": "P",
-            "strike": 685.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.42
-          }
-        ],
-        "contracts": 10,
-        "entry_cost": 420.0,
-        "max_risk": 420.0,
-        "expiry": "2026-12-16",
-        "open_date": "2026-12-16"
-      },
+      "position": null,
       "trade_pnls": [
         -466.5,
         733.5,
-        -376.5
+        -376.5,
+        -296.5
       ],
       "daily_equity": [
         39527.0,
