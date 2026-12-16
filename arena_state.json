@@ -38,10 +38,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39999.85,
-        39907.85
+        39907.85,
+        39960.35
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T002",
@@ -80,10 +81,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39970.85,
-        39851.85
+        39851.85,
+        39881.85
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T003",
@@ -122,10 +124,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39964.35,
-        39818.35
+        39818.35,
+        39839.35
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T004",
@@ -142,7 +145,7 @@
       "entry_min": 0,
       "cash": 41266.35,
       "peak_equity": 40000.0,
-      "max_dd": 0.004553750000000036,
+      "max_dd": 0.0046912500000000365,
       "eliminated": false,
       "position": {
         "legs": [
@@ -164,10 +167,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39984.85,
-        39817.85
+        39817.85,
+        39812.35
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T005",
@@ -206,10 +210,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39970.85,
-        39851.85
+        39851.85,
+        39881.85
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T006",
@@ -256,10 +261,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39987.7,
-        39972.2
+        39972.2,
+        39974.2
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T007",
@@ -276,7 +282,7 @@
       "entry_min": 15,
       "cash": 40163.4,
       "peak_equity": 40000.0,
-      "max_dd": 0.002314999999999964,
+      "max_dd": 0.0030399999999999637,
       "eliminated": false,
       "position": {
         "legs": [
@@ -306,10 +312,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39936.4,
-        39907.4
+        39907.4,
+        39878.4
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T008",
@@ -326,7 +333,7 @@
       "entry_min": 15,
       "cash": 40177.7,
       "peak_equity": 40000.0,
-      "max_dd": 0.0016575000000000728,
+      "max_dd": 0.0022200000000000726,
       "eliminated": false,
       "position": {
         "legs": [
@@ -356,10 +363,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39960.7,
-        39933.7
+        39933.7,
+        39911.2
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T009",
@@ -376,7 +384,7 @@
       "entry_min": 15,
       "cash": 40221.4,
       "peak_equity": 40000.0,
-      "max_dd": 0.0021899999999999637,
+      "max_dd": 0.0026399999999999636,
       "eliminated": false,
       "position": {
         "legs": [
@@ -406,10 +414,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39966.4,
-        39912.4
+        39912.4,
+        39894.4
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T010",
@@ -426,7 +435,7 @@
       "entry_min": 15,
       "cash": 40170.7,
       "peak_equity": 40000.0,
-      "max_dd": 0.0012200000000000728,
+      "max_dd": 0.0013700000000000728,
       "eliminated": false,
       "position": {
         "legs": [
@@ -456,10 +465,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39979.2,
-        39951.2
+        39951.2,
+        39945.2
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T011",
@@ -476,7 +486,7 @@
       "entry_min": 15,
       "cash": 40252.799999999996,
       "peak_equity": 40034.7,
-      "max_dd": 0.0,
+      "max_dd": 7.243716076307441e-05,
       "eliminated": false,
       "position": {
         "legs": [
@@ -508,10 +518,11 @@
       ],
       "daily_equity": [
         40002.7,
-        40034.7
+        40034.7,
+        40031.8
       ],
       "last_trade_date": "2026-12-15",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T012",
@@ -527,7 +538,7 @@
       "entry_hour": 10,
       "entry_min": 15,
       "cash": 40382.200000000004,
-      "peak_equity": 40085.4,
+      "peak_equity": 40091.200000000004,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -560,10 +571,11 @@
       ],
       "daily_equity": [
         40005.4,
-        40085.4
+        40085.4,
+        40091.2
       ],
       "last_trade_date": "2026-12-15",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T013",
@@ -579,7 +591,7 @@
       "entry_hour": 10,
       "entry_min": 15,
       "cash": 40453.09999999999,
-      "peak_equity": 40097.2,
+      "peak_equity": 40107.59999999999,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -612,10 +624,11 @@
       ],
       "daily_equity": [
         40012.7,
-        40097.2
+        40097.2,
+        40107.6
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T014",
@@ -631,7 +644,7 @@
       "entry_hour": 10,
       "entry_min": 15,
       "cash": 40500.200000000004,
-      "peak_equity": 40113.4,
+      "peak_equity": 40135.200000000004,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -664,10 +677,11 @@
       ],
       "daily_equity": [
         40024.4,
-        40113.4
+        40113.4,
+        40135.2
       ],
       "last_trade_date": "2026-12-15",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T015",
@@ -684,7 +698,7 @@
       "entry_min": 15,
       "cash": 40298.09999999999,
       "peak_equity": 40073.2,
-      "max_dd": 0.0,
+      "max_dd": 0.0003768104369006174,
       "eliminated": false,
       "position": {
         "legs": [
@@ -716,10 +730,11 @@
       ],
       "daily_equity": [
         40012.7,
-        40073.2
+        40073.2,
+        40058.1
       ],
       "last_trade_date": "2026-12-15",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T016",
@@ -736,7 +751,7 @@
       "entry_min": 30,
       "cash": 40218.8,
       "peak_equity": 40001.8,
-      "max_dd": 7.999999999992724e-05,
+      "max_dd": 0.00032498537565809536,
       "eliminated": false,
       "position": {
         "legs": [
@@ -782,10 +797,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39996.8,
-        40001.8
+        40001.8,
+        39988.8
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T017",
@@ -801,7 +817,7 @@
       "entry_hour": 10,
       "entry_min": 30,
       "cash": 40310.8,
-      "peak_equity": 40013.8,
+      "peak_equity": 40039.8,
       "max_dd": 0.00047999999999992726,
       "eliminated": false,
       "position": {
@@ -848,10 +864,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39980.8,
-        40013.8
+        40013.8,
+        40039.8
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T018",
@@ -867,7 +884,7 @@
       "entry_hour": 10,
       "entry_min": 30,
       "cash": 40318.4,
-      "peak_equity": 40024.4,
+      "peak_equity": 40036.9,
       "max_dd": 0.00020249999999996361,
       "eliminated": false,
       "position": {
@@ -914,10 +931,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39991.9,
-        40024.4
+        40024.4,
+        40036.9
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T019",
@@ -980,10 +998,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39941.8,
-        39992.8
+        39992.8,
+        39984.8
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T020",
@@ -999,7 +1018,7 @@
       "entry_hour": 10,
       "entry_min": 30,
       "cash": 40246.4,
-      "peak_equity": 40031.9,
+      "peak_equity": 40032.9,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -1046,10 +1065,11 @@
       "trade_pnls": [],
       "daily_equity": [
         40006.4,
-        40031.9
+        40031.9,
+        40032.9
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T021",
@@ -1065,7 +1085,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 40873.6,
-      "peak_equity": 40011.6,
+      "peak_equity": 40033.6,
       "max_dd": 0.002710000000000036,
       "eliminated": false,
       "position": {
@@ -1112,10 +1132,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39891.6,
-        40011.6
+        40011.6,
+        40033.6
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T022",
@@ -1131,7 +1152,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 41700.4,
-      "peak_equity": 40077.4,
+      "peak_equity": 40170.4,
       "max_dd": 0.0006899999999999636,
       "eliminated": false,
       "position": {
@@ -1178,10 +1199,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39972.4,
-        40077.4
+        40077.4,
+        40170.4
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T023",
@@ -1198,7 +1220,7 @@
       "entry_min": 0,
       "cash": 42901.6,
       "peak_equity": 40413.1,
-      "max_dd": 0.0,
+      "max_dd": 0.00044540013015581585,
       "eliminated": false,
       "position": {
         "legs": [
@@ -1244,10 +1266,11 @@
       "trade_pnls": [],
       "daily_equity": [
         40201.6,
-        40413.1
+        40413.1,
+        40395.1
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T024",
@@ -1263,7 +1286,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 41900.2,
-      "peak_equity": 40170.7,
+      "peak_equity": 40206.7,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -1310,10 +1333,11 @@
       "trade_pnls": [],
       "daily_equity": [
         40041.7,
-        40170.7
+        40170.7,
+        40206.7
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T025",
@@ -1329,7 +1353,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 41555.2,
-      "peak_equity": 40097.2,
+      "peak_equity": 40160.2,
       "max_dd": 0.0011325000000000727,
       "eliminated": false,
       "position": {
@@ -1376,10 +1400,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39954.7,
-        40097.2
+        40097.2,
+        40160.2
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T026",
@@ -1395,7 +1420,7 @@
       "entry_hour": 10,
       "entry_min": 30,
       "cash": 40627.299999999996,
-      "peak_equity": 40150.6,
+      "peak_equity": 40175.799999999996,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -1428,10 +1453,11 @@
       ],
       "daily_equity": [
         40003.6,
-        40150.6
+        40150.6,
+        40175.8
       ],
       "last_trade_date": "2026-12-15",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T027",
@@ -1447,7 +1473,7 @@
       "entry_hour": 10,
       "entry_min": 30,
       "cash": 40669.299999999996,
-      "peak_equity": 40150.6,
+      "peak_equity": 40153.299999999996,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -1480,10 +1506,11 @@
       ],
       "daily_equity": [
         40017.1,
-        40150.6
+        40150.6,
+        40153.3
       ],
       "last_trade_date": "2026-12-15",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T028",
@@ -1499,7 +1526,7 @@
       "entry_hour": 10,
       "entry_min": 30,
       "cash": 41255.8,
-      "peak_equity": 40308.5,
+      "peak_equity": 40349.8,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -1532,10 +1559,11 @@
       ],
       "daily_equity": [
         40106.0,
-        40308.5
+        40308.5,
+        40349.8
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T029",
@@ -1584,10 +1612,11 @@
       ],
       "daily_equity": [
         39931.6,
-        40069.6
+        40069.6,
+        40025.0
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T030",
@@ -1603,7 +1632,7 @@
       "entry_hour": 10,
       "entry_min": 30,
       "cash": 40539.4,
-      "peak_equity": 40215.4,
+      "peak_equity": 40287.4,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -1634,10 +1663,11 @@
       "trade_pnls": [],
       "daily_equity": [
         40033.4,
-        40215.4
+        40215.4,
+        40287.4
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T031",
@@ -1654,7 +1684,7 @@
       "entry_min": 15,
       "cash": 44664.0,
       "peak_equity": 40000.0,
-      "max_dd": 0.002275,
+      "max_dd": 0.014025,
       "eliminated": false,
       "position": {
         "legs": [
@@ -1700,10 +1730,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39909.0,
-        39994.0
+        39994.0,
+        39439.0
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T032",
@@ -1720,7 +1751,7 @@
       "entry_min": 15,
       "cash": 46851.2,
       "peak_equity": 40000.0,
-      "max_dd": 0.007320000000000073,
+      "max_dd": 0.013820000000000074,
       "eliminated": false,
       "position": {
         "legs": [
@@ -1766,10 +1797,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39707.2,
-        39807.2
+        39807.2,
+        39447.2
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T033",
@@ -1786,7 +1818,7 @@
       "entry_min": 15,
       "cash": 48564.0,
       "peak_equity": 40000.0,
-      "max_dd": 0.00915,
+      "max_dd": 0.017275,
       "eliminated": false,
       "position": {
         "legs": [
@@ -1832,10 +1864,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39634.0,
-        39759.0
+        39759.0,
+        39309.0
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T034",
@@ -1852,7 +1885,7 @@
       "entry_min": 15,
       "cash": 44869.6,
       "peak_equity": 40000.0,
-      "max_dd": 0.004160000000000036,
+      "max_dd": 0.0048100000000000365,
       "eliminated": false,
       "position": {
         "legs": [
@@ -1898,10 +1931,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39833.6,
-        39951.6
+        39951.6,
+        39807.6
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T035",
@@ -1918,7 +1952,7 @@
       "entry_min": 15,
       "cash": 46087.0,
       "peak_equity": 40000.0,
-      "max_dd": 0.0052,
+      "max_dd": 0.0060125,
       "eliminated": false,
       "position": {
         "legs": [
@@ -1964,10 +1998,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39792.0,
-        39939.5
+        39939.5,
+        39759.5
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T036",
@@ -1984,7 +2019,7 @@
       "entry_min": 0,
       "cash": 40526.2,
       "peak_equity": 40000.0,
-      "max_dd": 0.0007950000000000728,
+      "max_dd": 0.0008325000000000728,
       "eliminated": false,
       "position": {
         "legs": [
@@ -2030,10 +2065,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39968.2,
-        39971.2
+        39971.2,
+        39966.7
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T037",
@@ -2049,7 +2085,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 41287.0,
-      "peak_equity": 40124.5,
+      "peak_equity": 40249.5,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -2096,10 +2132,11 @@
       "trade_pnls": [],
       "daily_equity": [
         40024.5,
-        40124.5
+        40124.5,
+        40249.5
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T038",
@@ -2115,7 +2152,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 41478.4,
-      "peak_equity": 40008.4,
+      "peak_equity": 40044.4,
       "max_dd": 0.004739999999999964,
       "eliminated": false,
       "position": {
@@ -2162,10 +2199,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39810.4,
-        40008.4
+        40008.4,
+        40044.4
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T039",
@@ -2228,10 +2266,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39804.5,
-        39934.5
+        39934.5,
+        39887.0
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T040",
@@ -2294,10 +2333,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39837.0,
-        39977.0
+        39977.0,
+        39972.0
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T041",
@@ -2314,7 +2354,7 @@
       "entry_min": 0,
       "cash": 37591.100000000006,
       "peak_equity": 40024.8,
-      "max_dd": 0.0032299999999999274,
+      "max_dd": 0.0374442845435829,
       "eliminated": false,
       "position": {
         "legs": [
@@ -2346,10 +2386,11 @@
       ],
       "daily_equity": [
         39870.8,
-        40024.8
+        40024.8,
+        38526.1
       ],
       "last_trade_date": "2026-12-15",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T042",
@@ -2365,7 +2406,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 38583.9,
-      "peak_equity": 40284.9,
+      "peak_equity": 40316.4,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -2396,10 +2437,11 @@
       "trade_pnls": [],
       "daily_equity": [
         40008.4,
-        40284.9
+        40284.9,
+        40316.4
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T043",
@@ -2415,7 +2457,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 38087.0,
-      "peak_equity": 40247.0,
+      "peak_equity": 40582.0,
       "max_dd": 0.002325,
       "eliminated": false,
       "position": {
@@ -2446,10 +2488,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39907.0,
-        40247.0
+        40247.0,
+        40582.0
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T044",
@@ -2466,7 +2509,7 @@
       "entry_min": 0,
       "cash": 38016.2,
       "peak_equity": 40233.5,
-      "max_dd": 3.75e-05,
+      "max_dd": 0.027223582338101404,
       "eliminated": false,
       "position": {
         "legs": [
@@ -2498,10 +2541,11 @@
       ],
       "daily_equity": [
         39998.5,
-        40233.5
+        40233.5,
+        39138.2
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T045",
@@ -2517,7 +2561,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 38386.8,
-      "peak_equity": 40318.8,
+      "peak_equity": 40764.8,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -2548,10 +2592,11 @@
       "trade_pnls": [],
       "daily_equity": [
         40004.8,
-        40318.8
+        40318.8,
+        40764.8
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T046",
@@ -2567,7 +2612,7 @@
       "entry_hour": 10,
       "entry_min": 15,
       "cash": 39281.049999999996,
-      "peak_equity": 40317.85,
+      "peak_equity": 40548.049999999996,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -2592,10 +2637,11 @@
       ],
       "daily_equity": [
         40045.85,
-        40317.85
+        40317.85,
+        40548.05
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T047",
@@ -2611,7 +2657,7 @@
       "entry_hour": 10,
       "entry_min": 15,
       "cash": 38423.35,
-      "peak_equity": 40275.85,
+      "peak_equity": 40333.35,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -2634,10 +2680,11 @@
       "trade_pnls": [],
       "daily_equity": [
         40049.85,
-        40275.85
+        40275.85,
+        40333.35
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T048",
@@ -2653,7 +2700,7 @@
       "entry_hour": 10,
       "entry_min": 15,
       "cash": 38718.35,
-      "peak_equity": 40166.85,
+      "peak_equity": 40172.35,
       "max_dd": 3.7500000000363797e-06,
       "eliminated": false,
       "position": {
@@ -2676,10 +2723,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39999.85,
-        40166.85
+        40166.85,
+        40172.35
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T049",
@@ -2695,7 +2743,7 @@
       "entry_hour": 10,
       "entry_min": 15,
       "cash": 37719.35,
-      "peak_equity": 40391.35,
+      "peak_equity": 40562.35,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -2718,10 +2766,11 @@
       "trade_pnls": [],
       "daily_equity": [
         40044.85,
-        40391.35
+        40391.35,
+        40562.35
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T050",
@@ -2737,7 +2786,7 @@
       "entry_hour": 10,
       "entry_min": 15,
       "cash": 38220.35,
-      "peak_equity": 40317.85,
+      "peak_equity": 40393.35,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -2760,10 +2809,11 @@
       "trade_pnls": [],
       "daily_equity": [
         40045.85,
-        40317.85
+        40317.85,
+        40393.35
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T051",
@@ -2780,7 +2830,7 @@
       "entry_min": 30,
       "cash": 40338.1,
       "peak_equity": 40000.0,
-      "max_dd": 0.004035000000000036,
+      "max_dd": 0.005347500000000036,
       "eliminated": false,
       "position": {
         "legs": [
@@ -2810,10 +2860,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39933.1,
-        39838.6
+        39838.6,
+        39786.1
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T052",
@@ -2860,10 +2911,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39952.8,
-        39810.8
+        39810.8,
+        39816.8
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T053",
@@ -2880,7 +2932,7 @@
       "entry_min": 30,
       "cash": 40683.5,
       "peak_equity": 40000.0,
-      "max_dd": 0.008975,
+      "max_dd": 0.015225,
       "eliminated": false,
       "position": {
         "legs": [
@@ -2910,10 +2962,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39838.5,
-        39641.0
+        39641.0,
+        39391.0
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T054",
@@ -2930,7 +2983,7 @@
       "entry_min": 30,
       "cash": 40305.1,
       "peak_equity": 40000.0,
-      "max_dd": 0.0033975000000000363,
+      "max_dd": 0.004222500000000036,
       "eliminated": false,
       "position": {
         "legs": [
@@ -2960,10 +3013,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39943.6,
-        39864.1
+        39864.1,
+        39831.1
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T055",
@@ -3010,10 +3064,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39952.8,
-        39810.8
+        39810.8,
+        39816.8
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T056",
@@ -3030,7 +3085,7 @@
       "entry_min": 30,
       "cash": 37276.7,
       "peak_equity": 40000.0,
-      "max_dd": 0.005532500000000073,
+      "max_dd": 0.008695000000000072,
       "eliminated": false,
       "position": {
         "legs": [
@@ -3060,10 +3115,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39880.2,
-        39778.7
+        39778.7,
+        39652.2
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T057",
@@ -3080,7 +3136,7 @@
       "entry_min": 30,
       "cash": 37276.7,
       "peak_equity": 40000.0,
-      "max_dd": 0.005532500000000073,
+      "max_dd": 0.008695000000000072,
       "eliminated": false,
       "position": {
         "legs": [
@@ -3110,10 +3166,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39880.2,
-        39778.7
+        39778.7,
+        39652.2
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T058",
@@ -3130,7 +3187,7 @@
       "entry_min": 30,
       "cash": 37276.7,
       "peak_equity": 40000.0,
-      "max_dd": 0.005532500000000073,
+      "max_dd": 0.008695000000000072,
       "eliminated": false,
       "position": {
         "legs": [
@@ -3160,10 +3217,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39880.2,
-        39778.7
+        39778.7,
+        39652.2
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T059",
@@ -3180,7 +3238,7 @@
       "entry_min": 30,
       "cash": 37276.7,
       "peak_equity": 40000.0,
-      "max_dd": 0.005532500000000073,
+      "max_dd": 0.008695000000000072,
       "eliminated": false,
       "position": {
         "legs": [
@@ -3210,10 +3268,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39880.2,
-        39778.7
+        39778.7,
+        39652.2
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T060",
@@ -3230,7 +3289,7 @@
       "entry_min": 30,
       "cash": 37276.7,
       "peak_equity": 40000.0,
-      "max_dd": 0.005532500000000073,
+      "max_dd": 0.008695000000000072,
       "eliminated": false,
       "position": {
         "legs": [
@@ -3260,10 +3319,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39880.2,
-        39778.7
+        39778.7,
+        39652.2
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T061",
@@ -3280,7 +3340,7 @@
       "entry_min": 45,
       "cash": 40205.39999999998,
       "peak_equity": 40386.59999999999,
-      "max_dd": 0.0,
+      "max_dd": 0.004486636656713159,
       "eliminated": false,
       "position": null,
       "trade_pnls": [
@@ -3291,10 +3351,11 @@
       ],
       "daily_equity": [
         40291.2,
-        40386.6
+        40386.6,
+        40205.4
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T062",
@@ -3310,7 +3371,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 40111.59999999998,
-      "peak_equity": 40056.399999999994,
+      "peak_equity": 40111.59999999998,
       "max_dd": 0.0031605436334769437,
       "eliminated": false,
       "position": null,
@@ -3322,10 +3383,11 @@
       ],
       "daily_equity": [
         40056.4,
-        39929.8
+        39929.8,
+        40111.6
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T063",
@@ -3353,10 +3415,11 @@
       ],
       "daily_equity": [
         40045.6,
-        40015.2
+        40015.2,
+        40044.4
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T064",
@@ -3372,7 +3435,7 @@
       "entry_hour": 10,
       "entry_min": 30,
       "cash": 40159.59999999998,
-      "peak_equity": 40104.399999999994,
+      "peak_equity": 40159.59999999998,
       "max_dd": 0.003605589411635777,
       "eliminated": false,
       "position": null,
@@ -3384,10 +3447,11 @@
       ],
       "daily_equity": [
         40104.4,
-        39959.8
+        39959.8,
+        40159.6
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T065",
@@ -3404,7 +3468,7 @@
       "entry_min": 0,
       "cash": 39752.40000000002,
       "peak_equity": 40089.600000000006,
-      "max_dd": 0.0035520434227329324,
+      "max_dd": 0.00841115900383098,
       "eliminated": false,
       "position": null,
       "trade_pnls": [
@@ -3415,10 +3479,11 @@
       ],
       "daily_equity": [
         40089.6,
-        39947.2
+        39947.2,
+        39752.4
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T066",
@@ -3434,7 +3499,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 41836.0,
-      "peak_equity": 41078.0,
+      "peak_equity": 41836.0,
       "max_dd": 0.0119,
       "eliminated": false,
       "position": null,
@@ -3446,10 +3511,11 @@
       ],
       "daily_equity": [
         39524.0,
-        41078.0
+        41078.0,
+        41836.0
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T067",
@@ -3465,7 +3531,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 42736.0,
-      "peak_equity": 41388.0,
+      "peak_equity": 42736.0,
       "max_dd": 0.00965,
       "eliminated": false,
       "position": null,
@@ -3477,10 +3543,11 @@
       ],
       "daily_equity": [
         39614.0,
-        41388.0
+        41388.0,
+        42736.0
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T068",
@@ -3496,7 +3563,7 @@
       "entry_hour": 10,
       "entry_min": 15,
       "cash": 42866.009765625,
-      "peak_equity": 41118.0,
+      "peak_equity": 42866.009765625,
       "max_dd": 0.00965,
       "eliminated": false,
       "position": null,
@@ -3508,10 +3575,11 @@
       ],
       "daily_equity": [
         39614.0,
-        41118.0
+        41118.0,
+        42866.01
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T069",
@@ -3527,7 +3595,7 @@
       "entry_hour": 10,
       "entry_min": 15,
       "cash": 43505.600000000006,
-      "peak_equity": 42061.600000000006,
+      "peak_equity": 43505.600000000006,
       "max_dd": 0.016559999999999856,
       "eliminated": false,
       "position": null,
@@ -3539,10 +3607,11 @@
       ],
       "daily_equity": [
         39337.6,
-        42061.6
+        42061.6,
+        43505.6
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T070",
@@ -3558,7 +3627,7 @@
       "entry_hour": 10,
       "entry_min": 30,
       "cash": 43466.0,
-      "peak_equity": 42008.0,
+      "peak_equity": 43466.0,
       "max_dd": 0.01215,
       "eliminated": false,
       "position": null,
@@ -3570,10 +3639,11 @@
       ],
       "daily_equity": [
         39514.0,
-        42008.0
+        42008.0,
+        43466.0
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T071",
@@ -3590,7 +3660,7 @@
       "entry_min": 45,
       "cash": 39276.399999999994,
       "peak_equity": 40088.2,
-      "max_dd": 0.016433763551369305,
+      "max_dd": 0.020250347982698223,
       "eliminated": false,
       "position": null,
       "trade_pnls": [
@@ -3601,10 +3671,11 @@
       ],
       "daily_equity": [
         40088.2,
-        39429.4
+        39429.4,
+        39276.4
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T072",
@@ -3632,10 +3703,11 @@
       ],
       "daily_equity": [
         40073.2,
-        39762.4
+        39762.4,
+        39869.8
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T073",
@@ -3651,7 +3723,7 @@
       "entry_hour": 10,
       "entry_min": 15,
       "cash": 40089.20000000001,
-      "peak_equity": 40062.8,
+      "peak_equity": 40089.20000000001,
       "max_dd": 0.0013778367962298463,
       "eliminated": false,
       "position": null,
@@ -3663,10 +3735,11 @@
       ],
       "daily_equity": [
         40062.8,
-        40007.6
+        40007.6,
+        40089.2
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T074",
@@ -3683,7 +3756,7 @@
       "entry_min": 30,
       "cash": 39195.598046875006,
       "peak_equity": 40000.0,
-      "max_dd": 0.01115,
+      "max_dd": 0.020110048828124855,
       "eliminated": false,
       "position": null,
       "trade_pnls": [
@@ -3694,10 +3767,11 @@
       ],
       "daily_equity": [
         39803.2,
-        39554.0
+        39554.0,
+        39195.6
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T075",
@@ -3725,10 +3799,11 @@
       ],
       "daily_equity": [
         40100.8,
-        39877.6
+        39877.6,
+        39995.2
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T076",
@@ -3743,62 +3818,24 @@
       "sl_mult": 0.8,
       "entry_hour": 13,
       "entry_min": 30,
-      "cash": 40079.200000000004,
+      "cash": 38491.600000000006,
       "peak_equity": 40000.0,
-      "max_dd": 0.0063,
+      "max_dd": 0.037709999999999855,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261216P00694000",
-            "right": "P",
-            "strike": 694.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 1.8
-          },
-          {
-            "symbol": "SPY261216P00691000",
-            "right": "P",
-            "strike": 691.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.53
-          },
-          {
-            "symbol": "SPY261216C00694000",
-            "right": "C",
-            "strike": 694.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 0.67
-          },
-          {
-            "symbol": "SPY261216C00697000",
-            "right": "C",
-            "strike": 697.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.15
-          }
-        ],
-        "contracts": 6,
-        "entry_cost": -1074.0,
-        "max_risk": 726.0,
-        "expiry": "2026-12-16",
-        "open_date": "2026-12-16"
-      },
+      "position": null,
       "trade_pnls": [
         -123.0,
         -103.0,
-        -711.6
+        -711.6,
+        -513.6
       ],
       "daily_equity": [
         39864.0,
-        39748.0
+        39748.0,
+        38491.6
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T077",
@@ -3813,62 +3850,24 @@
       "sl_mult": 1.0,
       "entry_hour": 13,
       "entry_min": 45,
-      "cash": 39737.99511718749,
+      "cash": 39087.59511718749,
       "peak_equity": 40000.0,
-      "max_dd": 0.004940000000000146,
+      "max_dd": 0.02281012207031272,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261216P00697000",
-            "right": "P",
-            "strike": 697.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 0.96
-          },
-          {
-            "symbol": "SPY261216P00693000",
-            "right": "P",
-            "strike": 693.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.17
-          },
-          {
-            "symbol": "SPY261216C00697000",
-            "right": "C",
-            "strike": 697.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 1.5
-          },
-          {
-            "symbol": "SPY261216C00701000",
-            "right": "C",
-            "strike": 701.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.26
-          }
-        ],
-        "contracts": 4,
-        "entry_cost": -812.0,
-        "max_risk": 788.0,
-        "expiry": "2026-12-16",
-        "open_date": "2026-12-16"
-      },
+      "position": null,
       "trade_pnls": [
         -102.4,
         -74.4,
-        -853.0
+        -853.0,
+        161.6
       ],
       "daily_equity": [
         39887.2,
-        39802.4
+        39802.4,
+        39087.6
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T078",
@@ -3883,62 +3882,24 @@
       "sl_mult": 1.2,
       "entry_hour": 14,
       "entry_min": 0,
-      "cash": 40050.596093749984,
+      "cash": 39384.19609374998,
       "peak_equity": 40000.0,
-      "max_dd": 0.003255000000000291,
+      "max_dd": 0.015395097656250436,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261216P00697000",
-            "right": "P",
-            "strike": 697.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 0.96
-          },
-          {
-            "symbol": "SPY261216P00692000",
-            "right": "P",
-            "strike": 692.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.13
-          },
-          {
-            "symbol": "SPY261216C00697000",
-            "right": "C",
-            "strike": 697.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 1.5
-          },
-          {
-            "symbol": "SPY261216C00702000",
-            "right": "C",
-            "strike": 702.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.17
-          }
-        ],
-        "contracts": 4,
-        "entry_cost": -864.0,
-        "max_risk": 1136.0,
-        "expiry": "2026-12-16",
-        "open_date": "2026-12-16"
-      },
+      "position": null,
       "trade_pnls": [
         -67.8,
         -46.8,
-        -662.4
+        -662.4,
+        197.6
       ],
       "daily_equity": [
         39924.4,
-        39869.8
+        39869.8,
+        39384.2
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T079",
@@ -3953,62 +3914,24 @@
       "sl_mult": 0.8,
       "entry_hour": 14,
       "entry_min": 15,
-      "cash": 40079.200000000004,
+      "cash": 39163.600000000006,
       "peak_equity": 40000.0,
-      "max_dd": 0.0063,
+      "max_dd": 0.020909999999999856,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261216P00697000",
-            "right": "P",
-            "strike": 697.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 0.96
-          },
-          {
-            "symbol": "SPY261216P00694000",
-            "right": "P",
-            "strike": 694.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.26
-          },
-          {
-            "symbol": "SPY261216C00697000",
-            "right": "C",
-            "strike": 697.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 1.5
-          },
-          {
-            "symbol": "SPY261216C00700000",
-            "right": "C",
-            "strike": 700.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.41
-          }
-        ],
-        "contracts": 6,
-        "entry_cost": -1074.0,
-        "max_risk": 726.0,
-        "expiry": "2026-12-16",
-        "open_date": "2026-12-16"
-      },
+      "position": null,
       "trade_pnls": [
         -123.0,
         -103.0,
-        -711.6
+        -711.6,
+        158.4
       ],
       "daily_equity": [
         39864.0,
-        39748.0
+        39748.0,
+        39163.6
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T080",
@@ -4023,62 +3946,24 @@
       "sl_mult": 1.0,
       "entry_hour": 14,
       "entry_min": 30,
-      "cash": 40202.596093749984,
+      "cash": 39320.19609374998,
       "peak_equity": 40000.0,
-      "max_dd": 0.003255000000000291,
+      "max_dd": 0.016995097656250437,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261216P00698000",
-            "right": "P",
-            "strike": 698.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 2.03
-          },
-          {
-            "symbol": "SPY261216P00693000",
-            "right": "P",
-            "strike": 693.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.2
-          },
-          {
-            "symbol": "SPY261216C00697000",
-            "right": "C",
-            "strike": 697.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 0.76
-          },
-          {
-            "symbol": "SPY261216C00702000",
-            "right": "C",
-            "strike": 702.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.05
-          }
-        ],
-        "contracts": 4,
-        "entry_cost": -1016.0,
-        "max_risk": 984.0,
-        "expiry": "2026-12-16",
-        "open_date": "2026-12-16"
-      },
+      "position": null,
       "trade_pnls": [
         -67.8,
         -46.8,
-        -662.4
+        -662.4,
+        133.6
       ],
       "daily_equity": [
         39924.4,
-        39869.8
+        39869.8,
+        39320.2
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T081",
@@ -4094,7 +3979,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 41381.7,
-      "peak_equity": 40055.7,
+      "peak_equity": 40124.7,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -4125,10 +4010,11 @@
       "trade_pnls": [],
       "daily_equity": [
         40015.7,
-        40055.7
+        40055.7,
+        40124.7
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T082",
@@ -4144,7 +4030,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 41523.7,
-      "peak_equity": 40110.2,
+      "peak_equity": 40199.2,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -4175,10 +4061,11 @@
       "trade_pnls": [],
       "daily_equity": [
         40025.7,
-        40110.2
+        40110.2,
+        40199.2
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T083",
@@ -4194,7 +4081,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 41823.7,
-      "peak_equity": 40139.7,
+      "peak_equity": 40244.2,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -4225,10 +4112,11 @@
       "trade_pnls": [],
       "daily_equity": [
         40037.7,
-        40139.7
+        40139.7,
+        40244.2
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T084",
@@ -4244,7 +4132,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 41983.7,
-      "peak_equity": 40139.2,
+      "peak_equity": 40217.2,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -4275,10 +4163,11 @@
       "trade_pnls": [],
       "daily_equity": [
         40058.2,
-        40139.2
+        40139.2,
+        40217.2
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T085",
@@ -4294,7 +4183,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 42173.7,
-      "peak_equity": 40183.7,
+      "peak_equity": 40284.7,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -4325,10 +4214,11 @@
       "trade_pnls": [],
       "daily_equity": [
         40056.2,
-        40183.7
+        40183.7,
+        40284.7
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T086",
@@ -4344,7 +4234,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 42051.309765625,
-      "peak_equity": 41197.3,
+      "peak_equity": 42051.309765625,
       "max_dd": 0.023242499999999926,
       "eliminated": false,
       "position": null,
@@ -4356,10 +4246,11 @@
       ],
       "daily_equity": [
         39070.3,
-        41197.3
+        41197.3,
+        42051.31
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T087",
@@ -4376,7 +4267,7 @@
       "entry_min": 15,
       "cash": 40068.0,
       "peak_equity": 40684.0,
-      "max_dd": 0.014825,
+      "max_dd": 0.015141087405368204,
       "eliminated": false,
       "position": null,
       "trade_pnls": [
@@ -4387,10 +4278,11 @@
       ],
       "daily_equity": [
         39407.0,
-        40684.0
+        40684.0,
+        40068.0
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T088",
@@ -4407,7 +4299,7 @@
       "entry_min": 30,
       "cash": 39568.0,
       "peak_equity": 40254.0,
-      "max_dd": 0.011825,
+      "max_dd": 0.01704178466736225,
       "eliminated": false,
       "position": null,
       "trade_pnls": [
@@ -4418,10 +4310,11 @@
       ],
       "daily_equity": [
         39527.0,
-        40254.0
+        40254.0,
+        39568.0
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T089",
@@ -4437,7 +4330,7 @@
       "entry_hour": 11,
       "entry_min": 0,
       "cash": 41678.009765625,
-      "peak_equity": 41094.0,
+      "peak_equity": 41678.009765625,
       "max_dd": 0.025825,
       "eliminated": false,
       "position": null,
@@ -4449,10 +4342,11 @@
       ],
       "daily_equity": [
         38967.0,
-        41094.0
+        41094.0,
+        41678.01
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T090",
@@ -4469,7 +4363,7 @@
       "entry_min": 30,
       "cash": 39308.0,
       "peak_equity": 40000.0,
-      "max_dd": 0.00315,
+      "max_dd": 0.0173,
       "eliminated": false,
       "position": null,
       "trade_pnls": [
@@ -4480,10 +4374,11 @@
       ],
       "daily_equity": [
         39947.0,
-        39874.0
+        39874.0,
+        39308.0
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T091",
@@ -4498,62 +4393,24 @@
       "sl_mult": 1.5,
       "entry_hour": 9,
       "entry_min": 45,
-      "cash": 41043.8,
+      "cash": 38092.600000000006,
       "peak_equity": 42404.600000000006,
-      "max_dd": 0.0,
+      "max_dd": 0.10168708111855788,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261216P00685000",
-            "right": "P",
-            "strike": 685.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 0.6
-          },
-          {
-            "symbol": "SPY261216P00680000",
-            "right": "P",
-            "strike": 680.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.22
-          },
-          {
-            "symbol": "SPY261216C00693000",
-            "right": "C",
-            "strike": 693.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 1.83
-          },
-          {
-            "symbol": "SPY261216C00698000",
-            "right": "C",
-            "strike": 698.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.48
-          }
-        ],
-        "contracts": 7,
-        "entry_cost": -1211.0,
-        "max_risk": 2289.0,
-        "expiry": "2026-12-16",
-        "open_date": "2026-12-16"
-      },
+      "position": null,
       "trade_pnls": [
         1774.0,
         674.8,
-        -2532.8
+        -2532.8,
+        -1740.2
       ],
       "daily_equity": [
         41748.0,
-        42404.6
+        42404.6,
+        38092.6
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T092",
@@ -4568,62 +4425,24 @@
       "sl_mult": 2.0,
       "entry_hour": 10,
       "entry_min": 0,
-      "cash": 38809.593164062506,
+      "cash": 36164.7931640625,
       "peak_equity": 40000.0,
-      "max_dd": 0.041804999999999926,
+      "max_dd": 0.09588017089843742,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261216P00685000",
-            "right": "P",
-            "strike": 685.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 0.41
-          },
-          {
-            "symbol": "SPY261216P00680000",
-            "right": "P",
-            "strike": 680.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.16
-          },
-          {
-            "symbol": "SPY261216C00694000",
-            "right": "C",
-            "strike": 694.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 1.25
-          },
-          {
-            "symbol": "SPY261216C00699000",
-            "right": "C",
-            "strike": 699.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.24
-          }
-        ],
-        "contracts": 8,
-        "entry_cost": -1008.0,
-        "max_risk": 2992.0,
-        "expiry": "2026-12-16",
-        "open_date": "2026-12-16"
-      },
+      "position": null,
       "trade_pnls": [
         -212.4,
         -1418.2,
-        -487.21
+        -487.21,
+        -1636.8
       ],
       "daily_equity": [
         39764.2,
-        38327.8
+        38327.8,
+        36164.79
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T093",
@@ -4638,62 +4457,24 @@
       "sl_mult": 2.5,
       "entry_hour": 10,
       "entry_min": 15,
-      "cash": 40037.19121093749,
+      "cash": 37871.79121093749,
       "peak_equity": 40258.0,
-      "max_dd": 0.029450047195588597,
+      "max_dd": 0.05927290946054229,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261216P00685000",
-            "right": "P",
-            "strike": 685.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 0.41
-          },
-          {
-            "symbol": "SPY261216P00680000",
-            "right": "P",
-            "strike": 680.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.16
-          },
-          {
-            "symbol": "SPY261216C00695000",
-            "right": "C",
-            "strike": 695.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 0.91
-          },
-          {
-            "symbol": "SPY261216C00700000",
-            "right": "C",
-            "strike": 700.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.17
-          }
-        ],
-        "contracts": 9,
-        "entry_cost": -891.0,
-        "max_risk": 3609.0,
-        "expiry": "2026-12-16",
-        "open_date": "2026-12-16"
-      },
+      "position": null,
       "trade_pnls": [
         284.0,
         -1164.8,
-        120.59
+        120.59,
+        -1274.4
       ],
       "daily_equity": [
         40258.0,
-        39072.4
+        39072.4,
+        37871.79
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T094",
@@ -4708,62 +4489,24 @@
       "sl_mult": 2.0,
       "entry_hour": 10,
       "entry_min": 30,
-      "cash": 39169.59218749999,
+      "cash": 34943.59218749999,
       "peak_equity": 40000.0,
-      "max_dd": 0.052770000000000074,
+      "max_dd": 0.12641019531250022,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261216P00690000",
-            "right": "P",
-            "strike": 690.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 1.29
-          },
-          {
-            "symbol": "SPY261216P00685000",
-            "right": "P",
-            "strike": 685.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.42
-          },
-          {
-            "symbol": "SPY261216C00693000",
-            "right": "C",
-            "strike": 693.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 1.71
-          },
-          {
-            "symbol": "SPY261216C00698000",
-            "right": "C",
-            "strike": 698.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.32
-          }
-        ],
-        "contracts": 10,
-        "entry_cost": -2260.0,
-        "max_risk": 2740.0,
-        "expiry": "2026-12-16",
-        "open_date": "2026-12-16"
-      },
+      "position": null,
       "trade_pnls": [
         -346.0,
         -1715.4,
-        -932.81
+        -932.81,
+        -1966.0
       ],
       "daily_equity": [
         39628.0,
-        37889.2
+        37889.2,
+        34943.59
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T095",
@@ -4778,62 +4521,24 @@
       "sl_mult": 3.0,
       "entry_hour": 11,
       "entry_min": 0,
-      "cash": 37917.990234375,
+      "cash": 33701.990234375,
       "peak_equity": 40000.0,
-      "max_dd": 0.05785,
+      "max_dd": 0.157450244140625,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261216P00685000",
-            "right": "P",
-            "strike": 685.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 0.67
-          },
-          {
-            "symbol": "SPY261216P00680000",
-            "right": "P",
-            "strike": 680.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.19
-          },
-          {
-            "symbol": "SPY261216C00693000",
-            "right": "C",
-            "strike": 693.0,
-            "expiry": "2026-12-16",
-            "qty": -1,
-            "entry_price": 0.59
-          },
-          {
-            "symbol": "SPY261216C00698000",
-            "right": "C",
-            "strike": 698.0,
-            "expiry": "2026-12-16",
-            "qty": 1,
-            "entry_price": 0.09
-          }
-        ],
-        "contracts": 10,
-        "entry_cost": -980.0,
-        "max_risk": 4020.0,
-        "expiry": "2026-12-16",
-        "open_date": "2026-12-16"
-      },
+      "position": null,
       "trade_pnls": [
         -236.0,
         -2026.0,
-        -696.01
+        -696.01,
+        -3236.0
       ],
       "daily_equity": [
         39738.0,
-        37686.0
+        37686.0,
+        33701.99
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T096",
@@ -4849,7 +4554,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 39157.45,
-      "peak_equity": 40568.7,
+      "peak_equity": 40814.95,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -4874,10 +4579,11 @@
       ],
       "daily_equity": [
         40006.7,
-        40568.7
+        40568.7,
+        40814.95
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T097",
@@ -4894,7 +4600,7 @@
       "entry_min": 0,
       "cash": 37322.05,
       "peak_equity": 40652.05,
-      "max_dd": 0.00012374999999992725,
+      "max_dd": 0.00022139104915988245,
       "eliminated": false,
       "position": {
         "legs": [
@@ -4916,10 +4622,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39995.05,
-        40652.05
+        40652.05,
+        40643.05
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T098",
@@ -4936,7 +4643,7 @@
       "entry_min": 0,
       "cash": 36256.75,
       "peak_equity": 40804.25,
-      "max_dd": 0.00145625,
+      "max_dd": 0.005330327110533829,
       "eliminated": false,
       "position": {
         "legs": [
@@ -4958,10 +4665,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39941.75,
-        40804.25
+        40804.25,
+        40586.75
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T099",
@@ -4977,7 +4685,7 @@
       "entry_hour": 10,
       "entry_min": 0,
       "cash": 40092.09999999999,
-      "peak_equity": 40655.7,
+      "peak_equity": 41253.09999999999,
       "max_dd": 0.0,
       "eliminated": false,
       "position": {
@@ -5002,10 +4710,11 @@
       ],
       "daily_equity": [
         40011.7,
-        40655.7
+        40655.7,
+        41253.1
       ],
       "last_trade_date": "2026-12-16",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     },
     {
       "tid": "T100",
@@ -5022,7 +4731,7 @@
       "entry_min": 0,
       "cash": 35536.75,
       "peak_equity": 41086.75,
-      "max_dd": 0.00020625,
+      "max_dd": 0.0003650812001435986,
       "eliminated": false,
       "position": {
         "legs": [
@@ -5044,10 +4753,11 @@
       "trade_pnls": [],
       "daily_equity": [
         39991.75,
-        41086.75
+        41086.75,
+        41071.75
       ],
       "last_trade_date": "2026-12-11",
-      "last_eod_date": "2026-12-14"
+      "last_eod_date": "2026-12-16"
     }
   ]
 }
