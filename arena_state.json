@@ -3687,40 +3687,17 @@
       "sl_mult": 0.5,
       "entry_hour": 10,
       "entry_min": 15,
-      "cash": 42073.009765625,
+      "cash": 43640.009765625,
       "peak_equity": 42866.009765625,
       "max_dd": 0.00965,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261217C00713000",
-            "right": "C",
-            "strike": 713.0,
-            "expiry": "2026-12-17",
-            "qty": 1,
-            "entry_price": 1.15
-          },
-          {
-            "symbol": "SPY261217C00716000",
-            "right": "C",
-            "strike": 716.0,
-            "expiry": "2026-12-17",
-            "qty": -1,
-            "entry_price": 0.37
-          }
-        ],
-        "contracts": 10,
-        "entry_cost": 780.0,
-        "max_risk": 780.0,
-        "expiry": "2026-12-17",
-        "open_date": "2026-12-17"
-      },
+      "position": null,
       "trade_pnls": [
         -373.0,
         1517.0,
         2247.01,
-        -473.0
+        -473.0,
+        787.0
       ],
       "daily_equity": [
         39614.0,
@@ -3941,40 +3918,17 @@
       "sl_mult": 1.5,
       "entry_hour": 11,
       "entry_min": 0,
-      "cash": 40080.60000000001,
+      "cash": 40058.000000000015,
       "peak_equity": 40100.8,
       "max_dd": 0.005565973746159605,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261217P00710000",
-            "right": "P",
-            "strike": 710.0,
-            "expiry": "2026-12-17",
-            "qty": -1,
-            "entry_price": 0.62
-          },
-          {
-            "symbol": "SPY261217P00705000",
-            "right": "P",
-            "strike": 705.0,
-            "expiry": "2026-12-17",
-            "qty": 1,
-            "entry_price": 0.18
-          }
-        ],
-        "contracts": 2,
-        "entry_cost": -88.0,
-        "max_risk": 912.0,
-        "expiry": "2026-12-17",
-        "open_date": "2026-12-17"
-      },
+      "position": null,
       "trade_pnls": [
         103.4,
         -220.6,
         47.4,
-        75.4
+        75.4,
+        65.4
       ],
       "daily_equity": [
         40100.8,
