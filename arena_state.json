@@ -1507,37 +1507,14 @@
       "sl_mult": 2.0,
       "entry_hour": 10,
       "entry_min": 30,
-      "cash": 40669.299999999996,
+      "cash": 39267.399999999994,
       "peak_equity": 40153.299999999996,
       "max_dd": 0.010422555555832274,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY270108C00712000",
-            "right": "C",
-            "strike": 712.0,
-            "expiry": "2027-01-08",
-            "qty": -1,
-            "entry_price": 5.84
-          },
-          {
-            "symbol": "SPY270108C00717000",
-            "right": "C",
-            "strike": 717.0,
-            "expiry": "2027-01-08",
-            "qty": 1,
-            "entry_price": 4.37
-          }
-        ],
-        "contracts": 3,
-        "entry_cost": -441.0,
-        "max_risk": 1059.0,
-        "expiry": "2027-01-08",
-        "open_date": "2026-12-15"
-      },
+      "position": null,
       "trade_pnls": [
-        236.1
+        236.1,
+        -960.9
       ],
       "daily_equity": [
         40017.1,
@@ -2408,38 +2385,15 @@
       "sl_mult": 0.4,
       "entry_hour": 10,
       "entry_min": 0,
-      "cash": 37133.100000000006,
+      "cash": 37591.600000000006,
       "peak_equity": 40024.8,
       "max_dd": 0.053321940396953815,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY270115P00710000",
-            "right": "P",
-            "strike": 710.0,
-            "expiry": "2027-01-15",
-            "qty": 1,
-            "entry_price": 13.59
-          },
-          {
-            "symbol": "SPY270115P00705000",
-            "right": "P",
-            "strike": 705.0,
-            "expiry": "2027-01-15",
-            "qty": -1,
-            "entry_price": 11.57
-          }
-        ],
-        "contracts": 5,
-        "entry_cost": 1010.0,
-        "max_risk": 1010.0,
-        "expiry": "2027-01-15",
-        "open_date": "2026-12-17"
-      },
+      "position": null,
       "trade_pnls": [
         -1377.2,
-        -461.5
+        -461.5,
+        -551.5
       ],
       "daily_equity": [
         39870.8,
@@ -2515,36 +2469,14 @@
       "sl_mult": 0.5,
       "entry_hour": 10,
       "entry_min": 0,
-      "cash": 38087.0,
+      "cash": 38904.0,
       "peak_equity": 40582.0,
       "max_dd": 0.03154107732492238,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY270108P00704000",
-            "right": "P",
-            "strike": 704.0,
-            "expiry": "2027-01-08",
-            "qty": 1,
-            "entry_price": 14.18
-          },
-          {
-            "symbol": "SPY270108P00699000",
-            "right": "P",
-            "strike": 699.0,
-            "expiry": "2027-01-08",
-            "qty": -1,
-            "entry_price": 12.28
-          }
-        ],
-        "contracts": 10,
-        "entry_cost": 1900.0,
-        "max_risk": 1900.0,
-        "expiry": "2027-01-08",
-        "open_date": "2026-12-11"
-      },
-      "trade_pnls": [],
+      "position": null,
+      "trade_pnls": [
+        -1083.0
+      ],
       "daily_equity": [
         39907.0,
         40247.0,
@@ -4833,30 +4765,15 @@
       "sl_mult": 0.45,
       "entry_hour": 10,
       "entry_min": 0,
-      "cash": 38312.84999999999,
+      "cash": 39534.899999999994,
       "peak_equity": 41253.09999999999,
       "max_dd": 0.036548768456188756,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261224P00711000",
-            "right": "P",
-            "strike": 711.0,
-            "expiry": "2026-12-24",
-            "qty": 1,
-            "entry_price": 7.8
-          }
-        ],
-        "contracts": 3,
-        "entry_cost": 2340.0,
-        "max_risk": 2340.0,
-        "expiry": "2026-12-24",
-        "open_date": "2026-12-17"
-      },
+      "position": null,
       "trade_pnls": [
         2090.7,
-        -1433.3
+        -1433.3,
+        -1117.95
       ],
       "daily_equity": [
         40011.7,
