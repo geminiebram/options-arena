@@ -4228,35 +4228,11 @@
       "sl_mult": 1.5,
       "entry_hour": 10,
       "entry_min": 0,
-      "cash": 40040.49999999998,
+      "cash": 39997.59999999998,
       "peak_equity": 40073.2,
       "max_dd": 0.007755806873421711,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261222P00722000",
-            "right": "P",
-            "strike": 722.0,
-            "expiry": "2026-12-22",
-            "qty": -1,
-            "entry_price": 0.11
-          },
-          {
-            "symbol": "SPY261222P00719000",
-            "right": "P",
-            "strike": 719.0,
-            "expiry": "2026-12-22",
-            "qty": 1,
-            "entry_price": 0.06
-          }
-        ],
-        "contracts": 3,
-        "entry_cost": -15.0,
-        "max_risk": 885.0,
-        "expiry": "2026-12-22",
-        "open_date": "2026-12-22"
-      },
+      "position": null,
       "trade_pnls": [
         77.1,
         -306.9,
@@ -4264,7 +4240,8 @@
         44.1,
         32.1,
         113.1,
-        26.1
+        26.1,
+        -27.9
       ],
       "daily_equity": [
         40073.2,
@@ -4899,27 +4876,11 @@
       "sl_mult": 0.5,
       "entry_hour": 10,
       "entry_min": 0,
-      "cash": 39865.809765625,
+      "cash": 40349.309765625,
       "peak_equity": 42051.309765625,
       "max_dd": 0.03866704768680427,
       "eliminated": false,
-      "position": {
-        "legs": [
-          {
-            "symbol": "SPY261222P00724000",
-            "right": "P",
-            "strike": 724.0,
-            "expiry": "2026-12-22",
-            "qty": 1,
-            "entry_price": 0.23
-          }
-        ],
-        "contracts": 10,
-        "entry_cost": 230.0,
-        "max_risk": 230.0,
-        "expiry": "2026-12-22",
-        "open_date": "2026-12-22"
-      },
+      "position": null,
       "trade_pnls": [
         -923.85,
         2133.5,
@@ -4927,7 +4888,8 @@
         -226.5,
         -356.5,
         -1256.5,
-        -316.5
+        -316.5,
+        253.5
       ],
       "daily_equity": [
         39070.3,
