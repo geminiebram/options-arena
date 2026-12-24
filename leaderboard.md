@@ -1,5 +1,5 @@
 # 100-Trader $40K Live Options Arena
-**Last Updated:** 2026-12-24 14:05 ET | **SPY Spot:** $739.30 | **Started:** 2026-12-10
+**Last Updated:** 2026-12-24 14:55 ET | **SPY Spot:** $739.30 | **Started:** 2026-12-10
 
 | Rank | ID | Tier | Strategy | Equity | Return | Max DD | PF | Win% | Trades | Open | Status | Score |
 | :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- | :--- | ---: |
@@ -18,12 +18,12 @@
 | #13 | T001 | T1 | CSP | $40,926.25 | +2.32% | 0.2% | 9.99 | 100% | 2 | YES | TRACKING | 87.4 |
 | #14 | T081 | T5 | NAKED_STRANGLE | $40,719.60 | +1.80% | 0.0% | 9.99 | 100% | 1 | YES | TRACKING | 83.5 |
 | #15 | T038 | T2 | BIWEEKLY_IC | $41,120.20 | +2.80% | 1.8% | 9.99 | 100% | 1 | YES | TRACKING | 81.8 |
-| #16 | T055 | T3 | MEAN_REV_PUT | $40,559.80 | +1.40% | 0.5% | 9.99 | 100% | 2 | NO | TRACKING | 80.5 |
-| #17 | T053 | T3 | MEAN_REV_PUT | $40,789.00 | +1.97% | 1.5% | 9.99 | 100% | 2 | NO | TRACKING | 79.7 |
-| #18 | T052 | T3 | MEAN_REV_PUT | $40,446.80 | +1.12% | 0.5% | 9.99 | 100% | 2 | NO | TRACKING | 78.4 |
+| #16 | T055 | T3 | MEAN_REV_PUT | $40,527.40 | +1.32% | 0.5% | 9.99 | 100% | 2 | YES | TRACKING | 79.9 |
+| #17 | T053 | T3 | MEAN_REV_PUT | $40,727.50 | +1.82% | 1.5% | 9.99 | 100% | 2 | YES | TRACKING | 79.0 |
+| #18 | T052 | T3 | MEAN_REV_PUT | $40,414.40 | +1.04% | 0.5% | 9.99 | 100% | 2 | YES | TRACKING | 77.8 |
 | #19 | T028 | T2 | TREND_CREDIT | $40,618.60 | +1.55% | 1.5% | 9.99 | 100% | 2 | YES | TRACKING | 77.6 |
 | #20 | T008 | T1 | PUT_CREDIT_LOW | $40,387.50 | +0.97% | 0.2% | 9.99 | 100% | 2 | YES | TRACKING | 77.3 |
-| #21 | T054 | T3 | MEAN_REV_PUT | $40,248.00 | +0.62% | 0.4% | 9.99 | 100% | 2 | NO | TRACKING | 74.7 |
+| #21 | T054 | T3 | MEAN_REV_PUT | $40,229.40 | +0.57% | 0.4% | 9.99 | 100% | 2 | YES | TRACKING | 74.3 |
 | #22 | T010 | T1 | PUT_CREDIT_LOW | $40,173.10 | +0.43% | 0.1% | 9.99 | 100% | 1 | YES | TRACKING | 73.2 |
 | #23 | T009 | T1 | PUT_CREDIT_LOW | $40,149.90 | +0.37% | 0.3% | 9.99 | 100% | 2 | YES | TRACKING | 72.8 |
 | #24 | T007 | T1 | PUT_CREDIT_LOW | $40,145.00 | +0.36% | 0.3% | 9.99 | 100% | 2 | YES | TRACKING | 72.7 |
@@ -76,7 +76,7 @@
 | #71 | T076 | T4 | POWER_HOUR_FLY | $38,769.60 | -3.08% | 3.8% | 0.23 | 56% | 9 | NO | TRACKING | 0.0 |
 | #72 | T087 | T5 | 0DTE_LOTTO_LONG | $38,710.00 | -3.23% | 4.8% | 0.51 | 10% | 10 | NO | TRACKING | 0.0 |
 | #73 | T080 | T4 | POWER_HOUR_FLY | $38,672.79 | -3.32% | 3.3% | 0.15 | 33% | 9 | NO | TRACKING | 0.0 |
-| #74 | T051 | T3 | MEAN_REV_PUT | $38,653.60 | -3.37% | 4.2% | 0.18 | 67% | 3 | NO | TRACKING | 0.0 |
+| #74 | T051 | T3 | MEAN_REV_PUT | $38,637.70 | -3.41% | 4.2% | 0.18 | 67% | 3 | YES | TRACKING | 0.0 |
 | #75 | T046 | T3 | LONG_TREND_OPT | $38,619.35 | -3.45% | 4.1% | 0.41 | 20% | 5 | YES | TRACKING | 0.0 |
 | #76 | T040 | T2 | BIWEEKLY_IC | $38,559.50 | -3.60% | 3.3% | 0.00 | 0% | 0 | YES | TRACKING | 0.0 |
 | #77 | T078 | T4 | POWER_HOUR_FLY | $38,516.90 | -3.71% | 3.7% | 0.24 | 44% | 9 | NO | TRACKING | 0.0 |
