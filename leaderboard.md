@@ -1,5 +1,5 @@
 # 100-Trader $40K Live Options Arena
-**Last Updated:** 2026-12-24 15:38 ET | **SPY Spot:** $739.30 | **Started:** 2026-12-10
+**Last Updated:** 2026-12-25 09:44 ET | **SPY Spot:** $739.30 | **Started:** 2026-12-10
 
 | Rank | ID | Tier | Strategy | Equity | Return | Max DD | PF | Win% | Trades | Open | Status | Score |
 | :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- | :--- | ---: |
@@ -59,27 +59,27 @@
 | #54 | T022 | T2 | IRON_CONDOR | $39,387.40 | -1.53% | 1.4% | 0.00 | 0% | 0 | YES | TRACKING | 0.0 |
 | #55 | T023 | T2 | IRON_CONDOR | $39,387.10 | -1.53% | 1.7% | 0.00 | 0% | 0 | YES | TRACKING | 0.0 |
 | #56 | T025 | T2 | IRON_CONDOR | $39,372.70 | -1.57% | 1.3% | 0.00 | 0% | 0 | YES | TRACKING | 0.0 |
-| #57 | T074 | T4 | 0DTE_PUT_CREDIT | $39,352.00 | -1.62% | 2.0% | 0.27 | 44% | 9 | YES | TRACKING | 0.0 |
+| #57 | T074 | T4 | 0DTE_PUT_CREDIT | $39,344.00 | -1.64% | 2.0% | 0.26 | 40% | 10 | NO | TRACKING | 0.0 |
 | #58 | T017 | T1 | WIDE_IC_SAFE | $39,264.40 | -1.84% | 1.7% | 0.00 | 0% | 1 | YES | TRACKING | 0.0 |
 | #59 | T034 | T2 | IRON_FLY | $39,205.60 | -1.99% | 1.4% | 0.00 | 0% | 0 | YES | TRACKING | 0.0 |
 | #60 | T026 | T2 | TREND_CREDIT | $39,187.00 | -2.03% | 2.0% | 0.30 | 50% | 2 | YES | TRACKING | 0.0 |
-| #61 | T032 | T2 | IRON_FLY | $39,135.20 | -2.16% | 2.5% | 0.00 | 0% | 0 | YES | TRACKING | 0.0 |
-| #62 | T030 | T2 | TREND_CREDIT | $39,077.40 | -2.31% | 2.4% | 0.00 | 0% | 0 | YES | TRACKING | 0.0 |
-| #63 | T014 | T1 | CALL_CREDIT_LOW | $39,008.10 | -2.48% | 2.3% | 0.15 | 33% | 3 | YES | TRACKING | 0.0 |
-| #64 | T035 | T2 | IRON_FLY | $39,007.00 | -2.48% | 1.8% | 0.00 | 0% | 0 | YES | TRACKING | 0.0 |
-| #65 | T090 | T5 | 0DTE_LOTTO_LONG | $38,991.50 | -2.52% | 2.5% | 0.00 | 0% | 9 | YES | TRACKING | 0.0 |
+| #61 | T090 | T5 | 0DTE_LOTTO_LONG | $39,180.99 | -2.05% | 2.5% | 0.19 | 10% | 10 | NO | TRACKING | 0.0 |
+| #62 | T032 | T2 | IRON_FLY | $39,135.20 | -2.16% | 2.5% | 0.00 | 0% | 0 | YES | TRACKING | 0.0 |
+| #63 | T030 | T2 | TREND_CREDIT | $39,077.40 | -2.31% | 2.4% | 0.00 | 0% | 0 | YES | TRACKING | 0.0 |
+| #64 | T014 | T1 | CALL_CREDIT_LOW | $39,008.10 | -2.48% | 2.3% | 0.15 | 33% | 3 | YES | TRACKING | 0.0 |
+| #65 | T035 | T2 | IRON_FLY | $39,007.00 | -2.48% | 1.8% | 0.00 | 0% | 0 | YES | TRACKING | 0.0 |
 | #66 | T027 | T2 | TREND_CREDIT | $38,959.00 | -2.60% | 2.5% | 0.25 | 50% | 2 | YES | TRACKING | 0.0 |
 | #67 | T033 | T2 | IRON_FLY | $38,919.00 | -2.70% | 3.1% | 0.00 | 0% | 0 | YES | TRACKING | 0.0 |
-| #68 | T039 | T2 | BIWEEKLY_IC | $38,842.00 | -2.90% | 3.0% | 0.00 | 0% | 0 | YES | TRACKING | 0.0 |
-| #69 | T088 | T5 | 0DTE_LOTTO_LONG | $38,840.00 | -2.90% | 3.4% | 0.40 | 10% | 10 | NO | TRACKING | 0.0 |
-| #70 | T037 | T2 | BIWEEKLY_IC | $38,782.00 | -3.04% | 3.4% | 0.00 | 0% | 0 | YES | TRACKING | 0.0 |
+| #68 | T088 | T5 | 0DTE_LOTTO_LONG | $38,840.00 | -2.90% | 3.4% | 0.40 | 10% | 10 | NO | TRACKING | 0.0 |
+| #69 | T039 | T2 | BIWEEKLY_IC | $38,794.00 | -3.02% | 3.0% | 0.00 | 0% | 1 | NO | TRACKING | 0.0 |
+| #70 | T037 | T2 | BIWEEKLY_IC | $38,774.00 | -3.06% | 3.4% | 0.00 | 0% | 1 | NO | TRACKING | 0.0 |
 | #71 | T076 | T4 | POWER_HOUR_FLY | $38,769.60 | -3.08% | 3.8% | 0.23 | 56% | 9 | NO | TRACKING | 0.0 |
 | #72 | T087 | T5 | 0DTE_LOTTO_LONG | $38,710.00 | -3.23% | 4.8% | 0.51 | 10% | 10 | NO | TRACKING | 0.0 |
 | #73 | T080 | T4 | POWER_HOUR_FLY | $38,672.79 | -3.32% | 3.3% | 0.15 | 33% | 9 | NO | TRACKING | 0.0 |
 | #74 | T051 | T3 | MEAN_REV_PUT | $38,637.70 | -3.41% | 4.2% | 0.18 | 67% | 3 | YES | TRACKING | 0.0 |
 | #75 | T046 | T3 | LONG_TREND_OPT | $38,619.35 | -3.45% | 4.1% | 0.41 | 20% | 5 | YES | TRACKING | 0.0 |
-| #76 | T040 | T2 | BIWEEKLY_IC | $38,559.50 | -3.60% | 3.3% | 0.00 | 0% | 0 | YES | TRACKING | 0.0 |
-| #77 | T078 | T4 | POWER_HOUR_FLY | $38,516.90 | -3.71% | 3.7% | 0.24 | 44% | 9 | NO | TRACKING | 0.0 |
+| #76 | T078 | T4 | POWER_HOUR_FLY | $38,516.90 | -3.71% | 3.7% | 0.24 | 44% | 9 | NO | TRACKING | 0.0 |
+| #77 | T040 | T2 | BIWEEKLY_IC | $38,504.00 | -3.74% | 3.3% | 0.00 | 0% | 1 | NO | TRACKING | 0.0 |
 | #78 | T047 | T3 | LONG_TREND_OPT | $38,446.95 | -3.88% | 4.7% | 0.00 | 0% | 3 | YES | TRACKING | 0.0 |
 | #79 | T079 | T4 | POWER_HOUR_FLY | $38,331.29 | -4.17% | 4.2% | 0.24 | 44% | 9 | NO | TRACKING | 0.0 |
 | #80 | T077 | T4 | POWER_HOUR_FLY | $38,271.90 | -4.32% | 4.3% | 0.22 | 44% | 9 | NO | TRACKING | 0.0 |
