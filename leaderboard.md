@@ -1,5 +1,5 @@
 # 100-Trader $40K Live Options Arena
-**Last Updated:** 2026-12-25 09:44 ET | **SPY Spot:** $739.30 | **Started:** 2026-12-10
+**Last Updated:** 2026-12-25 10:28 ET | **SPY Spot:** $739.30 | **Started:** 2026-12-10
 
 | Rank | ID | Tier | Strategy | Equity | Return | Max DD | PF | Win% | Trades | Open | Status | Score |
 | :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- | :--- | ---: |
@@ -71,15 +71,15 @@
 | #66 | T027 | T2 | TREND_CREDIT | $38,959.00 | -2.60% | 2.5% | 0.25 | 50% | 2 | YES | TRACKING | 0.0 |
 | #67 | T033 | T2 | IRON_FLY | $38,919.00 | -2.70% | 3.1% | 0.00 | 0% | 0 | YES | TRACKING | 0.0 |
 | #68 | T088 | T5 | 0DTE_LOTTO_LONG | $38,840.00 | -2.90% | 3.4% | 0.40 | 10% | 10 | NO | TRACKING | 0.0 |
-| #69 | T039 | T2 | BIWEEKLY_IC | $38,794.00 | -3.02% | 3.0% | 0.00 | 0% | 1 | NO | TRACKING | 0.0 |
-| #70 | T037 | T2 | BIWEEKLY_IC | $38,774.00 | -3.06% | 3.4% | 0.00 | 0% | 1 | NO | TRACKING | 0.0 |
-| #71 | T076 | T4 | POWER_HOUR_FLY | $38,769.60 | -3.08% | 3.8% | 0.23 | 56% | 9 | NO | TRACKING | 0.0 |
+| #69 | T076 | T4 | POWER_HOUR_FLY | $38,769.60 | -3.08% | 3.8% | 0.23 | 56% | 9 | NO | TRACKING | 0.0 |
+| #70 | T039 | T2 | BIWEEKLY_IC | $38,733.70 | -3.17% | 3.0% | 0.00 | 0% | 1 | YES | TRACKING | 0.0 |
+| #71 | T037 | T2 | BIWEEKLY_IC | $38,727.20 | -3.18% | 3.4% | 0.00 | 0% | 1 | YES | TRACKING | 0.0 |
 | #72 | T087 | T5 | 0DTE_LOTTO_LONG | $38,710.00 | -3.23% | 4.8% | 0.51 | 10% | 10 | NO | TRACKING | 0.0 |
 | #73 | T080 | T4 | POWER_HOUR_FLY | $38,672.79 | -3.32% | 3.3% | 0.15 | 33% | 9 | NO | TRACKING | 0.0 |
 | #74 | T051 | T3 | MEAN_REV_PUT | $38,637.70 | -3.41% | 4.2% | 0.18 | 67% | 3 | YES | TRACKING | 0.0 |
 | #75 | T046 | T3 | LONG_TREND_OPT | $38,619.35 | -3.45% | 4.1% | 0.41 | 20% | 5 | YES | TRACKING | 0.0 |
 | #76 | T078 | T4 | POWER_HOUR_FLY | $38,516.90 | -3.71% | 3.7% | 0.24 | 44% | 9 | NO | TRACKING | 0.0 |
-| #77 | T040 | T2 | BIWEEKLY_IC | $38,504.00 | -3.74% | 3.3% | 0.00 | 0% | 1 | NO | TRACKING | 0.0 |
+| #77 | T040 | T2 | BIWEEKLY_IC | $38,463.20 | -3.84% | 3.3% | 0.00 | 0% | 1 | YES | TRACKING | 0.0 |
 | #78 | T047 | T3 | LONG_TREND_OPT | $38,446.95 | -3.88% | 4.7% | 0.00 | 0% | 3 | YES | TRACKING | 0.0 |
 | #79 | T079 | T4 | POWER_HOUR_FLY | $38,331.29 | -4.17% | 4.2% | 0.24 | 44% | 9 | NO | TRACKING | 0.0 |
 | #80 | T077 | T4 | POWER_HOUR_FLY | $38,271.90 | -4.32% | 4.3% | 0.22 | 44% | 9 | NO | TRACKING | 0.0 |
