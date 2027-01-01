@@ -1,5 +1,5 @@
 # 100-Trader $40K Live Options Arena
-**Last Updated:** 2027-01-01 09:47 ET | **SPY Spot:** $723.09 | **Started:** 2026-12-10
+**Last Updated:** 2027-01-01 10:46 ET | **SPY Spot:** $723.09 | **Started:** 2026-12-10
 
 | Rank | ID | Tier | Strategy | Equity | Return | Max DD | PF | Win% | Trades | Open | Status | Score |
 | :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- | :--- | ---: |
@@ -24,9 +24,9 @@
 | #19 | T008 | T1 | PUT_CREDIT_LOW | $40,302.50 | +0.76% | 0.2% | 9.99 | 100% | 2 | YES | TRACKING | 75.7 |
 | #20 | T018 | T1 | WIDE_IC_SAFE | $40,156.80 | +0.39% | 0.1% | 9.99 | 100% | 1 | NO | TRACKING | 72.9 |
 | #21 | T020 | T1 | WIDE_IC_SAFE | $40,144.80 | +0.36% | 0.0% | 9.99 | 100% | 1 | NO | TRACKING | 72.7 |
-| #22 | T019 | T1 | WIDE_IC_SAFE | $40,141.60 | +0.35% | 0.2% | 9.99 | 100% | 1 | NO | TRACKING | 72.7 |
-| #23 | T010 | T1 | PUT_CREDIT_LOW | $40,120.10 | +0.30% | 0.1% | 9.99 | 100% | 1 | YES | TRACKING | 72.3 |
-| #24 | T016 | T1 | WIDE_IC_SAFE | $40,115.60 | +0.29% | 0.0% | 9.99 | 100% | 1 | NO | TRACKING | 72.2 |
+| #22 | T010 | T1 | PUT_CREDIT_LOW | $40,120.10 | +0.30% | 0.1% | 9.99 | 100% | 1 | YES | TRACKING | 72.3 |
+| #23 | T016 | T1 | WIDE_IC_SAFE | $40,115.60 | +0.29% | 0.0% | 9.99 | 100% | 1 | NO | TRACKING | 72.2 |
+| #24 | T019 | T1 | WIDE_IC_SAFE | $40,108.40 | +0.27% | 0.2% | 9.99 | 100% | 1 | YES | TRACKING | 72.0 |
 | #25 | T045 | T3 | TREND_DEBIT | $41,933.80 | +4.83% | 2.8% | 1.90 | 50% | 4 | YES | TRACKING | 63.9 |
 | #26 | T085 | T5 | NAKED_STRANGLE | $41,215.70 | +3.04% | 0.3% | 0.00 | 0% | 0 | YES | TRACKING | 57.8 |
 | #27 | T007 | T1 | PUT_CREDIT_LOW | $40,028.00 | +0.07% | 0.3% | 9.99 | 100% | 2 | YES | TRACKING | 57.6 |
@@ -88,8 +88,8 @@
 | #83 | T051 | T3 | MEAN_REV_PUT | $38,286.40 | -4.28% | 4.3% | 0.15 | 50% | 4 | YES | TRACKING | 0.0 |
 | #84 | T076 | T4 | POWER_HOUR_FLY | $38,224.41 | -4.44% | 4.4% | 0.26 | 46% | 13 | NO | TRACKING | 0.0 |
 | #85 | T040 | T2 | BIWEEKLY_IC | $38,217.20 | -4.46% | 5.0% | 0.00 | 0% | 1 | YES | TRACKING | 0.0 |
-| #86 | T044 | T3 | TREND_DEBIT | $38,071.20 | -4.82% | 6.6% | 0.31 | 17% | 6 | NO | TRACKING | 0.0 |
-| #87 | T078 | T4 | POWER_HOUR_FLY | $37,994.91 | -5.01% | 5.0% | 0.19 | 31% | 13 | NO | TRACKING | 0.0 |
+| #86 | T078 | T4 | POWER_HOUR_FLY | $37,994.91 | -5.01% | 5.0% | 0.19 | 31% | 13 | NO | TRACKING | 0.0 |
+| #87 | T044 | T3 | TREND_DEBIT | $37,914.70 | -5.21% | 6.6% | 0.31 | 17% | 6 | YES | TRACKING | 0.0 |
 | #88 | T077 | T4 | POWER_HOUR_FLY | $37,889.11 | -5.28% | 5.3% | 0.27 | 38% | 13 | NO | TRACKING | 0.0 |
 | #89 | T036 | T2 | BIWEEKLY_IC | $37,790.60 | -5.52% | 5.6% | 0.00 | 0% | 3 | YES | TRACKING | 0.0 |
 | #90 | T079 | T4 | POWER_HOUR_FLY | $37,465.11 | -6.34% | 6.3% | 0.17 | 31% | 13 | NO | TRACKING | 0.0 |

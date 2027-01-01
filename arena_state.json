@@ -967,11 +967,51 @@
       "sl_mult": 1.5,
       "entry_hour": 10,
       "entry_min": 30,
-      "cash": 40141.600000000006,
+      "cash": 40450.40000000001,
       "peak_equity": 40133.8,
       "max_dd": 0.0025049999999999274,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY270205P00695000",
+            "right": "P",
+            "strike": 695.0,
+            "expiry": "2027-02-05",
+            "qty": -1,
+            "entry_price": 5.43
+          },
+          {
+            "symbol": "SPY270205P00690000",
+            "right": "P",
+            "strike": 690.0,
+            "expiry": "2027-02-05",
+            "qty": 1,
+            "entry_price": 4.8
+          },
+          {
+            "symbol": "SPY270205C00750000",
+            "right": "C",
+            "strike": 750.0,
+            "expiry": "2027-02-05",
+            "qty": -1,
+            "entry_price": 2.8
+          },
+          {
+            "symbol": "SPY270205C00755000",
+            "right": "C",
+            "strike": 755.0,
+            "expiry": "2027-02-05",
+            "qty": 1,
+            "entry_price": 1.86
+          }
+        ],
+        "contracts": 2,
+        "entry_cost": -314.0,
+        "max_risk": 686.0,
+        "expiry": "2027-02-05",
+        "open_date": "2027-01-01"
+      },
       "trade_pnls": [
         146.8
       ],
@@ -984,7 +1024,7 @@
         39899.8,
         40133.8
       ],
-      "last_trade_date": "2026-12-11",
+      "last_trade_date": "2027-01-01",
       "last_eod_date": "2026-12-31"
     },
     {
@@ -2582,11 +2622,35 @@
       "sl_mult": 0.35,
       "entry_hour": 10,
       "entry_min": 0,
-      "cash": 38071.19999999999,
+      "cash": 36939.69999999999,
       "peak_equity": 40233.5,
       "max_dd": 0.06613642859805904,
       "eliminated": false,
-      "position": null,
+      "position": {
+        "legs": [
+          {
+            "symbol": "SPY270129P00727000",
+            "right": "P",
+            "strike": 727.0,
+            "expiry": "2027-01-29",
+            "qty": 1,
+            "entry_price": 12.78
+          },
+          {
+            "symbol": "SPY270129P00722000",
+            "right": "P",
+            "strike": 722.0,
+            "expiry": "2027-01-29",
+            "qty": -1,
+            "entry_price": 10.53
+          }
+        ],
+        "contracts": 5,
+        "entry_cost": 1125.0,
+        "max_risk": 1125.0,
+        "expiry": "2027-01-29",
+        "open_date": "2027-01-01"
+      },
       "trade_pnls": [
         -631.5,
         -667.8,
@@ -2604,7 +2668,7 @@
         37572.6,
         38071.2
       ],
-      "last_trade_date": "2026-12-24",
+      "last_trade_date": "2027-01-01",
       "last_eod_date": "2026-12-31"
     },
     {
