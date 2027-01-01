@@ -1,5 +1,5 @@
 # 100-Trader $40K Live Options Arena
-**Last Updated:** 2027-01-01 13:05 ET | **SPY Spot:** $723.09 | **Started:** 2026-12-10
+**Last Updated:** 2027-01-01 14:03 ET | **SPY Spot:** $723.09 | **Started:** 2026-12-10
 
 | Rank | ID | Tier | Strategy | Equity | Return | Max DD | PF | Win% | Trades | Open | Status | Score |
 | :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- | :--- | ---: |
